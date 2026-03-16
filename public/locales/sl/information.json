@@ -1,0 +1,38 @@
+{
+  "goBack": "Vrni se",
+  "tryAgain": "Poskusi znova",
+  "retry": "Ponovi",
+  "retryConnection": "Ponovitev povezave",
+  "emptyStateNoContent": {
+    "title": "Še ni ničesar!",
+    "description": "Zdi se, da trenutno ni vsebine. Poglejte kasneje ali poskusite kaj drugega."
+  },
+  "failedToLoadPage": {
+    "title": "Nekaj je šlo narobe",
+    "description": "Prišlo je do sistemske napake med nalaganjem strani. Prosimo, osvežite stran ali se obrnite na podporo, če težava vztraja."
+  },
+  "otherActiveSession": {
+    "title": "Napaka seje!",
+    "description": "Dostop iz te naprave trenutno ni mogoč iz varnostnih razlogov. To je lahko posledica drugega prijavljanja ali sistemske težave. Poskusite znova ali uporabite drugo napravo."
+  },
+  "noInternetConnection": {
+    "title": "Ups! Ste brez povezave",
+    "description": "Zdi se, da niste povezani z internetom. Preverite svojo Wi-Fi ali mobilne podatke in poskusite znova, ko boste spet povezani."
+  },
+  "pageNotFound": {
+    "title": "Ups! Ta stran manjka",
+    "description": "Zdi se, da ta stran ne obstaja ali je bila premaknjena. Poskusite preveriti URL ali se vrnite domov."
+  },
+  "tooManyRequest": {
+    "title": "Počakajte! Malo smo zasedeni",
+    "description": "Zdi se, da naši strežniki trenutno obravnavajo veliko zahtev. Dajte si trenutek in poskusite znova."
+  },
+  "underMaintenance": {
+    "title": "Kmalu se vrnemo!",
+    "description": "Izvajamo nekaj posodobitev, da bo vse delovalo gladko. Poglejte kmalu!"
+  },
+  "userRestriction": {
+    "title": "Ups! Dostop do tega ni dovoljen",
+    "description": "Zdi se, da nimate dovoljenja za ogled tega. Dvakrat preverite svoj dostop ali se obrnite na pomoč."
+  }
+}

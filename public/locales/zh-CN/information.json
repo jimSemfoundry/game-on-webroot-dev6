@@ -1,0 +1,38 @@
+{
+  "goBack": "返回",
+  "tryAgain": "重试",
+  "retry": "重试",
+  "retryConnection": "重试连接",
+  "emptyStateNoContent": {
+    "title": "这里还没有内容！",
+    "description": "看起来现在这里没有内容。稍后再回来看看或尝试其他内容。"
+  },
+  "failedToLoadPage": {
+    "title": "出了点问题",
+    "description": "加载页面时发生系统错误。请重新加载页面，如果问题仍然存在，请联系支持。"
+  },
+  "otherActiveSession": {
+    "title": "会话错误！",
+    "description": "由于安全原因，当前无法从此设备访问。这可能是由于另一个登录或系统问题。请重试或使用其他设备。"
+  },
+  "noInternetConnection": {
+    "title": "哎呀！您离线了",
+    "description": "看起来您没有连接到互联网。检查您的Wi-Fi或移动数据，等您重新在线后再试。"
+  },
+  "pageNotFound": {
+    "title": "哎呀！此页面丢失",
+    "description": "看起来这个页面不存在或已被移动。尝试检查网址或返回主页。"
+  },
+  "tooManyRequest": {
+    "title": "稍等一下！我们有点忙",
+    "description": "看起来我们的服务器现在处理了很多请求。稍等片刻再试。"
+  },
+  "underMaintenance": {
+    "title": "我们很快就会回来！",
+    "description": "我们正在进行一些更新，以保持系统顺畅运行。请稍后再回来！"
+  },
+  "userRestriction": {
+    "title": "哎呀！您无法访问此内容",
+    "description": "看起来您没有权限查看此内容。请仔细检查您的访问权限或寻求帮助。"
+  }
+}

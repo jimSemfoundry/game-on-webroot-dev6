@@ -1,0 +1,38 @@
+{
+  "goBack": "Zpět",
+  "tryAgain": "Zkusit znovu",
+  "retry": "Zkusit znovu",
+  "retryConnection": "Opakovat připojení",
+  "emptyStateNoContent": {
+    "title": "Zatím nic není!",
+    "description": "Vypadá to, že zde momentálně není žádný obsah. Zkontrolujte to později nebo vyzkoušejte něco jiného."
+  },
+  "failedToLoadPage": {
+    "title": "Něco se pokazilo",
+    "description": "Při načítání stránky došlo k systémové chybě. Prosím, znovu načtěte stránku nebo kontaktujte podporu, pokud problém přetrvává."
+  },
+  "otherActiveSession": {
+    "title": "Chyba relace!",
+    "description": "Přístup z tohoto zařízení je momentálně z bezpečnostních důvodů nedostupný. Může to být způsobeno jiným přihlášením nebo systémovým problémem. Zkuste to prosím znovu nebo použijte jiné zařízení."
+  },
+  "noInternetConnection": {
+    "title": "Oops! Jste offline",
+    "description": "Vypadá to, že nejste připojeni k internetu. Zkontrolujte svou Wi-Fi nebo mobilní data a zkuste to znovu, jakmile budete online."
+  },
+  "pageNotFound": {
+    "title": "Oops! Tato stránka chybí",
+    "description": "Vypadá to, že tato stránka neexistuje nebo byla přesunuta. Zkontrolujte URL nebo se vraťte na domovskou stránku."
+  },
+  "tooManyRequest": {
+    "title": "Chvíli počkejte! Jsme trochu zaneprázdněni",
+    "description": "Vypadá to, že naše servery momentálně zvládají hodně. Chvíli počkejte a zkuste to znovu."
+  },
+  "underMaintenance": {
+    "title": "Brzy se vrátíme!",
+    "description": "Provádíme několik aktualizací, abychom zajistili hladký chod. Zkontrolujte to brzy!"
+  },
+  "userRestriction": {
+    "title": "Oops! Nemůžete na to přistupovat",
+    "description": "Vypadá to, že nemáte oprávnění to zobrazit. Zkontrolujte svůj přístup nebo se obraťte o pomoc."
+  }
+}

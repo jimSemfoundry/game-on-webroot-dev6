@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Hoe oud moet ik zijn om me op uw site te registreren?",
+    "content": "<p class=\"leading-7\">U moet minimaal {{faqAge}} jaar oud zijn of de meerderjarigheid hebben bereikt in uw rechtsgebied om u te registreren. U moet ook wettelijk toegestaan zijn om online spellen te spelen volgens de wetten die op u van toepassing zijn. Voor meer informatie, lees alstublieft onze servicevoorwaarden.</p><p class=\"leading-7\">Gokken kan verslavend zijn, en spelers wordt aangeraden om zelfbeheersing uit te oefenen.</p>"
+  },
+  "faqTwo": {
+    "title": "Welke valuta ondersteunt de wallet?",
+    "content": "<p class=\"leading-7\">We ondersteunen belangrijke cryptocurrencies zoals {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Hoe doe ik een storting?",
+    "content": "<p class=\"leading-7\">Ga naar uw profielpagina en klik op \"Storten\", selecteer de cryptocurrency van uw keuze, kopieer het walletadres of scan de QR-code voor betaling.</p>"
+  },
+  "faqFour": {
+    "title": "Kan ik mijn cryptocurrencies op uw site ruilen?",
+    "content": "<p class=\"leading-7\">{{siteName}} biedt een ruilfunctie waar u veilig en eenvoudig uw cryptocurrencies kunt ruilen voor andere cryptocurrencies. Vanwege zorgen over het mengen van munten, heeft alle crypto die in {{siteName}} is gestort een rolloververeiste van 1x, wat betekent dat u met uw gestorte middelen minstens 1 keer moet inzetten voordat u het kunt ruilen.</p>"
+  },
+  "faqFive": {
+    "title": "Hoe doe ik een opname?",
+    "content": "<p class=\"leading-7\">Ga naar uw profielpagina en klik op \"Opnemen\", voer het adres in van de wallet waar u naartoe wilt opnemen en het bedrag dat u wilt opnemen. (Houd er rekening mee dat er verschillende kosten kunnen worden opgelegd afhankelijk van de verschillende blockchains)</p>"
+  },
+  "faqSix": {
+    "title": "Wat is het minimale opnamebedrag voor elke cryptocurrency?",
+    "content": "<p class=\"leading-7\">Vanwege de verschillende waarde van cryptocurrency en de verschillende mijnkosten, controleer alstublieft uw opnamepagina voor minimale opnamebedragen met betrekking tot elke cryptocurrency.</p>"
+  },
+  "faqSeven": {
+    "title": "Hoe lang duurt het om te storten en op te nemen?",
+    "content": "<p class=\"leading-7\">Elke transactie op de blockchain vereist verschillende cycli om te bevestigen.</p><p class=\"leading-7\">Over het algemeen vereist elke transactie 5-10 minuten voordat deze kan worden bevestigd door het blockchain-netwerk voor BTC en ETH-ketens; en ongeveer 1-2 minuten voor TRON, TON, SOLANA-ketens.</p><p class=\"leading-7\">Als u problemen ondervindt tijdens het storten of opnemen, kunt u uw transactie controleren met de respectieve blockchain-explorer voor het netwerk of contact opnemen met onze live ondersteuning.</p>"
+  },
+  "faqEight": {
+    "title": "Waar komen de transactiebevestigingen vandaan?",
+    "content": "<p class=\"leading-7\">Alle bevestigingsinformatie komt van de blockchain en miners voor de blockchain</p>"
+  },
+  "faqNine": {
+    "title": "Zijn uw spellen eerlijk?",
+    "content": "<p class=\"leading-7\">Transparantie, Vertrouwen en Eerlijkheid zijn onderdeel van de kernwaarden van {{gameLink}} en de basis van ons bedrijf. Dit is de reden waarom we alleen samenwerken met vertrouwde top-tier gamepartners om onze klanten de kwaliteitservaring te bieden die ze verdienen.</p><p class=\"leading-7\">Alle spellen van onze partners worden rigoureus getest op willekeurigheid door onafhankelijke auditors en zijn gelicentieerd door kansspelregulators die hen onderwerpen aan frequente audits van hun Random Number Generator.</p>"
+  },
+  "faqTen": {
+    "title": "Wat moet ik doen als mijn spel vastloopt of als ik word losgekoppeld?",
+    "content": "<p class=\"leading-7\">Als u technische problemen ondervindt, probeer dan de pagina te verversen. Spelstatussen worden opgeslagen door onze aanbieders en u zou uw vorige spelstatus moeten zien wanneer u opnieuw verbinding maakt.</p>"
+  }
+}

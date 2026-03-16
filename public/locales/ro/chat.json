@@ -1,0 +1,13 @@
+{
+  "global": "Global",
+  "notifications": "Notificări",
+  "support": "Suport",
+  "retry": "Reîncearcă",
+  "customerServiceChatFailedToLoad": "Chat-ul pentru asistență clienți nu a putut fi încărcat",
+  "read": "Citește",
+  "unread": "Necitit",
+  "customerService": "Serviciu clienți",
+  "today": "astăzi",
+  "earlier": "mai devreme",
+  "older": "mai vechi"
+}

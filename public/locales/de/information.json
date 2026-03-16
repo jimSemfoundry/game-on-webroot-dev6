@@ -1,0 +1,38 @@
+{
+  "goBack": "Zurück",
+  "tryAgain": "Noch einmal versuchen",
+  "retry": "Wiederholen",
+  "retryConnection": "Verbindung erneut versuchen",
+  "emptyStateNoContent": {
+    "title": "Noch nichts hier!",
+    "description": "Es scheint, als ob hier gerade kein Inhalt vorhanden ist. Schau später wieder vorbei oder probiere etwas anderes aus."
+  },
+  "failedToLoadPage": {
+    "title": "Etwas ist schiefgelaufen",
+    "description": "Es gab einen Systemfehler beim Laden der Seite. Bitte lade die Seite neu oder kontaktiere den Support, wenn das Problem weiterhin besteht."
+  },
+  "otherActiveSession": {
+    "title": "Sitzungsfehler!",
+    "description": "Der Zugriff von diesem Gerät ist aus Sicherheitsgründen derzeit nicht verfügbar. Dies kann auf eine andere Anmeldung oder ein Systemproblem zurückzuführen sein. Bitte versuche es erneut oder verwende ein anderes Gerät."
+  },
+  "noInternetConnection": {
+    "title": "Ups! Du bist offline",
+    "description": "Es sieht so aus, als ob du nicht mit dem Internet verbunden bist. Überprüfe dein WLAN oder mobile Daten und versuche es erneut, sobald du wieder online bist."
+  },
+  "pageNotFound": {
+    "title": "Ups! Diese Seite fehlt",
+    "description": "Es scheint, als ob diese Seite nicht existiert oder verschoben wurde. Überprüfe die URL oder gehe zurück zur Startseite."
+  },
+  "tooManyRequest": {
+    "title": "Warte kurz! Wir sind ein bisschen beschäftigt",
+    "description": "Es sieht so aus, als ob unsere Server gerade viel zu tun haben. Gib uns einen Moment und versuche es erneut."
+  },
+  "underMaintenance": {
+    "title": "Wir sind gleich zurück!",
+    "description": "Wir führen einige Updates durch, um alles reibungslos am Laufen zu halten. Schau bald wieder vorbei!"
+  },
+  "userRestriction": {
+    "title": "Ups! Du kannst darauf nicht zugreifen",
+    "description": "Es scheint, als hättest du keine Berechtigung, dies zu sehen. Überprüfe deinen Zugriff oder kontaktiere uns um Hilfe."
+  }
+}

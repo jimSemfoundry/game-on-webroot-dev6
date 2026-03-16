@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "LEVENSLANG",
+    "reward": "PRESTATIES \n PRIJZEN",
+    "achievements": "Prestaties",
+    "achievementDescription": "Prestatieprijzen zijn beloningen die worden gegeven voor het bereiken van nieuwe mijlpalen en het overwinnen van uitdagingen. Ze vieren je vooruitgang en succes, en ontgrendelen leuke verrassingen terwijl je nieuwe prestaties behaalt!",
+    "claimDistribution": "Claimverdeling",
+    "claimDistributionDescription": "Je beloningen worden direct toegekend en zijn beschikbaar om te claimen uit je stortings-<0>bonuspool</0> wanneer je een nieuwe achievement-beloning claimt.",
+    "expiration": "Vervaldatum",
+    "expirationDescription": "Geen - Claims zijn beschikbaar zolang het saldo van je Bonus Pool voldoende is.",
+    "generalTerms": "Algemene Voorwaarden",
+    "generalTermsDescription": "Beloningen worden berekend en bijgeschreven in USDT en vervolgens voor het gemak weergegeven in je voorkeursfiatvaluta. Houd er rekening mee dat valutaconversies bij benadering zijn.\n\nHet casino behoudt zich het recht voor om de geschiktheid op elk moment te wijzigen of in te trekken zonder verplichting tot toelichting. Misbruik of frauduleuze activiteiten leiden tot diskwalificatie van de promotie."
+  },
+  "luckyNumberSeven": {
+    "title": "Gelukkig Nummer \n Zeven",
+    "luckyNumberSeven": "Gelukkig Nummer Zeven",
+    "luckyNumberSevenDescription": "Raak de Gelukkige {{numberOne}}s en scoor een mooie bonus! Als je Bet ID eindigt op {{numberTwo}}, {{numberThree}} of {{numberFour}} terwijl je speelbare slots speelt, ontvang je een verrassingsbonus - tot {{money}}! Draai gewoon, raak die gelukkige cijfers en laat de goede tijden (en bonussen) rollen!",
+    "automaticDistribution": "Claimverdeling",
+    "automaticDistributionDescription": "Beloningen worden aan je bonuskalender toegevoegd na het claimen.",
+    "winningConditions": "Winnende Voorwaarden",
+    "winningConditionsDescription": "Als je Bet ID eindigt op {{number}}, ontvang je automatisch {{percentage}} van je inzetbedrag op je Bonuskalender.",
+    "winningConditionsDescription2": "Als je Bet ID eindigt op {{number}}, ontvang je automatisch {{percentage}} van je inzetbedrag op je Bonuskalender.",
+    "winningConditionsDescription3": "Als je Bet ID eindigt op {{number}}, ontvang je automatisch {{percentage}} van je inzetbedrag op je Bonuskalender.",
+    "expiration": "Vervaldatum",
+    "expirationDescription": "Geen - Beloningen worden automatisch naar de kalender gestuurd.",
+    "eligibility": "Geschiktheid",
+    "eligibilityDescription": "Alleen inzetten geplaatst op {{providerOne}} Soft, Pragmatic Play en {{providerTwo}} Slots komen in aanmerking voor deze promotie.",
+    "generalTerms": "Algemene Voorwaarden",
+    "generalTermsDescription": "Je kunt elke gelukkige {{number}} combo eenmaal per dag winnen.\n\nHet bonusbedrag is beperkt tot {{money}} per kwalificerende Bet ID.\n\nBeloningen worden berekend en gecrediteerd in BUCK/USDT, en vervolgens weergegeven in je favoriete fiat-valuta voor gemak. Houd er rekening mee dat valutaconversies bij benadering zijn.\n\nHet casino behoudt zich het recht voor om deze promotie op elk moment te wijzigen of te beëindigen. Misbruik of frauduleuze activiteiten leiden tot diskwalificatie van de promotie."
+  },
+  "mysteryBox": {
+    "title": "MAANDELIJKS",
+    "reward": "MYSTERIE \n DOOS",
+    "mysteryBox": "Mysterie Doos",
+    "mysteryBoxDescription": "Hoe meer je speelt, hoe beter je kansen om groot te scoren. Open je Mysterie Doos elke 7e van de maand om verrassingsbonussen te onthullen die zijn afgestemd op je activiteit. Draai, speel en claim wat er binnenin wacht!",
+    "claimDistribution": "Claimverdeling",
+    "claimDistributionDescription": "100% naar je saldo",
+    "goldMembersAndAbove": "Gouden Leden en hoger",
+    "yourBalance": "100% naar je saldo",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Het minimale claimbedrag is {{money}}",
+    "expiration": "Vervaldatum",
+    "expirationDescription": "Je Mysterie Doos moet binnen 3 dagen na toekenning worden geclaimd. Niet-geclaimde beloningen vervallen na deze periode.",
+    "generalTerms": "Algemene Voorwaarden",
+    "generalTermsDescription": "Beloningen worden berekend en gecrediteerd op basis van de eerste storting van de gebruiker of in USDT als er geen storting is gedaan, onderhevig aan een vereiste rollover van 1x. Bedragen worden weergegeven in je favoriete fiat-valuta; conversies zijn bij benadering.\n\nHet casino behoudt zich het recht voor om de geschiktheid op elk moment zonder kennisgeving te wijzigen of in te trekken. Misbruik of fraude leidt tot diskwalificatie."
+  },
+  "TheCannon": {
+    "title": "DE",
+    "reward": "KANON",
+    "theCannon": "Het Kanon",
+    "theCannonDescription": "Maak je klaar om Het Kanon te ontketenen — ons grootste maandelijkse belonings evenement! Op de {{day}}de van elke maand krijgen in aanmerking komende spelers de kans om hun kanon af te vuren en explosieve prijzen te winnen.",
+    "claimDistribution": "Claimverdeling",
+    "claimDistributionDescription": "{{percentageOne}} naar je saldo \n {{percentageTwo}} naar je kalender voor {{days}} dagen",
+    "goldMembersAndAbove": "Gouden Leden en hoger",
+    "yourBalance": "{{percentage}} naar je saldo",
+    "yourCalendar": "{{percentage}} naar je kalender voor {{days}} dagen",
+    "minimumClaimAmount": "Het minimale claimbedrag is {{money}}",
+    "expiration": "Vervaldatum",
+    "expirationDescription": "Je kanon moet worden afgevuurd voordat de volgende herlaadbeurt. Niet-geclaimde beloningen vervallen aan het begin van de volgende cyclus.",
+    "generalTerms": "Algemene Voorwaarden",
+    "generalTermsDescription": "Beloningen worden berekend en gecrediteerd in BUCK/USDT, en vervolgens weergegeven in je favoriete fiat-valuta voor gemak. Houd er rekening mee dat valutaconversies bij benadering zijn.\n\nHet casino behoudt zich het recht voor om de geschiktheid op elk moment te wijzigen of in te trekken, zonder de verplichting om dit te rechtvaardigen. Misbruik of frauduleuze activiteiten leiden tot diskwalificatie van de promotie."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "goBack": "Voltar",
+  "tryAgain": "Tente Novamente",
+  "retry": "Tentar Novamente",
+  "retryConnection": "Repetir Conexão",
+  "emptyStateNoContent": {
+    "title": "Nada Aqui Ainda!",
+    "description": "Parece que não há conteúdo aqui no momento. Volte mais tarde ou tente outra coisa."
+  },
+  "failedToLoadPage": {
+    "title": "Algo Deu Errado",
+    "description": "Houve um erro no sistema ao carregar a página. Por favor, recarregue a página ou entre em contato com o suporte se o problema persistir."
+  },
+  "otherActiveSession": {
+    "title": "Erro de Sessão!",
+    "description": "O acesso a partir deste dispositivo está atualmente indisponível por motivos de segurança. Isso pode ser devido a outro login ou a um problema no sistema. Por favor, tente novamente ou use um dispositivo diferente."
+  },
+  "noInternetConnection": {
+    "title": "Ops! Você Está Offline",
+    "description": "Parece que você não está conectado à internet. Verifique seu Wi-Fi ou dados móveis e tente novamente assim que estiver online."
+  },
+  "pageNotFound": {
+    "title": "Ops! Esta Página Está Ausente",
+    "description": "Parece que esta página não existe ou foi movida. Tente verificar a URL ou voltar para a página inicial."
+  },
+  "tooManyRequest": {
+    "title": "Aguarde! Estamos Um Pouco Ocupados",
+    "description": "Parece que nossos servidores estão lidando com muito no momento. Dê um momento e tente novamente."
+  },
+  "underMaintenance": {
+    "title": "Voltaremos Já!",
+    "description": "Estamos fazendo algumas atualizações para manter tudo funcionando sem problemas. Volte em breve!"
+  },
+  "userRestriction": {
+    "title": "Ops! Você Não Pode Acessar Isso",
+    "description": "Parece que você não tem permissão para visualizar isso. Verifique seu acesso ou entre em contato para obter ajuda."
+  }
+}

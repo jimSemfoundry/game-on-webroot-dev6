@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "LIVSTID",
+    "reward": "PRÆSTATIONER \n BELØNNINGER",
+    "achievements": "Præstationer",
+    "achievementDescription": "Præstationsbelønninger er belønninger givet for at nå nye milepæle og overvinde udfordringer. De fejrer din fremgang og succes, og låser sjove overraskelser op, når du opnår nye bedrifter undervejs!",
+    "claimDistribution": "Kravfordeling",
+    "claimDistributionDescription": "Dine belønninger optjenes øjeblikkeligt og kan kræves fra din indbetalings-<0>bonuspulje</0>, hver gang du gør krav på en ny achievements-belønning.",
+    "expiration": "Udløb",
+    "expirationDescription": "Ingen – krav er tilgængelige, så længe din Bonus Pool-saldo er tilstrækkelig.",
+    "generalTerms": "Generelle vilkår",
+    "generalTermsDescription": "Belønninger beregnes og krediteres i USDT og vises derefter i din foretrukne fiatvaluta for bekvemmelighed. Bemærk, at valutakonverteringer er omtrentlige.\n\nKasinoet forbeholder sig retten til at ændre eller tilbagekalde berettigelse til enhver tid uden pligt til at begrunde. Misbrug eller svig vil føre til diskvalifikation fra kampagnen."
+  },
+  "luckyNumberSeven": {
+    "title": "Heldigt Nummer \n Syv",
+    "luckyNumberSeven": "Heldigt Nummer Syv",
+    "luckyNumberSevenDescription": "Ram de Heldige {{numberOne}}'ere og score en sød bonus! Hvis dit Bet ID slutter med {{numberTwo}}, {{numberThree}} eller {{numberFour}} mens du spiller kvalificerede spilleautomater, får du en overraskelsesbonus - op til {{money}}! Bare spin, ram de heldige cifre, og lad de gode tider (og bonusser) rulle!",
+    "automaticDistribution": "Kravfordeling",
+    "automaticDistributionDescription": "Belønninger tilføjes til din bonuskalender ved krav.",
+    "winningConditions": "Vinderbetingelser",
+    "winningConditionsDescription": "Hvis dit Bet ID slutter med {{number}}, får du {{percentage}} af dit indsatsbeløb automatisk til din Bonuskalender.",
+    "winningConditionsDescription2": "Hvis dit Bet ID slutter med {{number}}, får du {{percentage}} af dit indsatsbeløb automatisk til din Bonuskalender.",
+    "winningConditionsDescription3": "Hvis dit Bet ID slutter med {{number}}, får du {{percentage}} af dit indsatsbeløb automatisk til din Bonuskalender.",
+    "expiration": "Udløb",
+    "expirationDescription": "Ingen - Belønninger sendes automatisk til kalenderen.",
+    "eligibility": "Berettigelse",
+    "eligibilityDescription": "Kun indsatser placeret på {{providerOne}} Soft, Pragmatic Play og {{providerTwo}} Slots kvalificerer til denne kampagne.",
+    "generalTerms": "Generelle vilkår",
+    "generalTermsDescription": "Du kan vinde hver heldig {{number}} kombination én gang om dagen.\n\n Bonusbeløbet er begrænset til {{money}} per kvalificerende Bet ID.\n\n Belønninger beregnes og krediteres i BUCK/USDT, og vises derefter i din foretrukne fiat-valuta for bekvemmelighed. Bemærk venligst, at valutakonverteringer er omtrentlige.\n\n Casinoet forbeholder sig retten til at ændre eller afslutte denne kampagne når som helst. Misbrug eller svigagtig aktivitet vil resultere i diskvalifikation fra kampagnen."
+  },
+  "mysteryBox": {
+    "title": "MÅNEDLIG",
+    "reward": "MYSTISK \n BOKS",
+    "mysteryBox": "Mystisk Boks",
+    "mysteryBoxDescription": "Jo mere du spiller, jo bedre er dine chancer for at score stort. Åbn din Mystiske Boks hver 7. i måneden for at afsløre overraskelsesbonusser tilpasset din aktivitet. Spin, spil, og krav det, der venter indeni!",
+    "claimDistribution": "Kravfordeling",
+    "claimDistributionDescription": "100% til din saldo",
+    "goldMembersAndAbove": "Guldmedlemmer og derover",
+    "yourBalance": "100% til din saldo",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Det mindste kravbeløb er {{money}}",
+    "expiration": "Udløb",
+    "expirationDescription": "Din Mystiske Boks skal kræves inden for 3 dage efter tildeling. Ureklamerede belønninger udløber efter denne periode.",
+    "generalTerms": "Generelle vilkår",
+    "generalTermsDescription": "Belønninger beregnes og krediteres baseret på brugerens første indbetaling eller i USDT, hvis der ikke er foretaget nogen indbetaling, underlagt et 1x omsætningskrav. Beløb vises i din foretrukne fiat-valuta; konverteringer er omtrentlige.\n\nCasinoet forbeholder sig retten til at ændre eller tilbagekalde berettigelse når som helst uden varsel. Enhver misbrug eller svindel vil resultere i diskvalifikation."
+  },
+  "TheCannon": {
+    "title": "KANONEN",
+    "reward": "KANON",
+    "theCannon": "Kanon",
+    "theCannonDescription": "Gør dig klar til at frigive Kanonen - vores største månedlige belønningsbegivenhed! Den {{day}}. i hver måned får kvalificerede spillere chancen for at affyre deres kanon og sprænge sig vej til eksplosive præmier.",
+    "claimDistribution": "Kravfordeling",
+    "claimDistributionDescription": "{{percentageOne}} til din saldo \n {{percentageTwo}} til din kalender i {{days}} dage",
+    "goldMembersAndAbove": "Guldmedlemmer og derover",
+    "yourBalance": "{{percentage}} til din saldo",
+    "yourCalendar": "{{percentage}} til din kalender i {{days}} dage",
+    "minimumClaimAmount": "Det mindste kravbeløb er {{money}}",
+    "expiration": "Udløb",
+    "expirationDescription": "Din kanon skal affyres før næste genladning. Ureklamerede belønninger udløber ved starten af næste cyklus.",
+    "generalTerms": "Generelle vilkår",
+    "generalTermsDescription": "Belønninger beregnes og krediteres i BUCK/USDT, og vises derefter i din foretrukne fiat-valuta for bekvemmelighed. Bemærk venligst, at valutakonverteringer er omtrentlige.\n\nCasinoet forbeholder sig retten til at ændre eller tilbagekalde berettigelse når som helst, uden forpligtelse til at retfærdiggøre. Enhver misbrug eller svigagtig aktivitet vil føre til diskvalifikation fra kampagnen."
+  }
+}

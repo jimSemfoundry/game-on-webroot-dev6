@@ -1,0 +1,38 @@
+{
+  "faqOne": {
+    "title": "Ano ang Level-Up Bonuses?",
+    "content": "<p class=\"leading-7\">Ang level up bonus ay aming paraan ng pagpapakita ng pagpapahalaga sa mga tapat na manlalaro na kasama namin mula sa simula. Habang umuusad ang mga manlalaro sa VIP levels, nag-unlock sila ng mas mataas na level up rewards.</p>"
+  },
+  "faqTwo": {
+    "title": "Ano ang Daily Cashback?",
+    "content": "<p class=\"leading-7\">Ang Daily Cashback ay ibinibigay sa mga manlalaro na nakaranas ng pagkalugi laban sa kanilang deposito. Ang bonus na ito ay ibinibigay araw-araw bilang isang porsyento ng halaga ng pagkalugi ng manlalaro. Ang porsyento ng Daily cashback ay tataas kasabay ng iyong VIP levels, hanggang sa maximum na 40% cashback, ang pinakamataas na cashback saanman. Pakitandaan na ang bonus na ito ay para lamang sa mga manlalaro na nasa net loss position.</p>"
+  },
+  "faqThree": {
+    "title": "Ano ang Conquests/Quests?",
+    "content": "<p class=\"leading-7\">Ang Conquests ay mga pang-araw-araw na quests na ibinibigay nang random sa mga manlalaro upang makakuha ng karagdagang mga gantimpala habang naglalaro sa aming website. Ang mga Conquest Rewards ay dapat i-claim sa loob ng 24 na oras bago ang susunod na cycle at mawawalan ng bisa kung hindi ma-claim. Ang mga gantimpala ng Conquest ay binabayaran sa BUCK/USDT at maaaring i-convert sa iyong napiling cryptocurrency sa pamamagitan ng aming swap function.</p>"
+  },
+  "faqFour": {
+    "title": "Ano ang Tournament Rewards?",
+    "content": "<p class=\"leading-7\">Ang Tournament Rewards ay mga premyo na ibinibigay para sa natatanging pagganap sa mga kumpetisyon. Ang Tournament Rewards ay magkakaroon ng akumulasyon hanggang sa ma-claim at walang petsa ng pag-expire. Ang mga gantimpala ng Tournament ay binabayaran sa BUCK/USDT at maaaring i-convert sa iyong napiling cryptocurrency sa pamamagitan ng aming swap function.</p>"
+  },
+  "faqFive": {
+    "title": "Ano ang Super Rakeback?",
+    "content": "<p class=\"leading-7\">Ang Super Rakeback ay aming mekanismo para i-unlock ang iyong mga deposit bonuses. Isang porsyento ng iyong taya (hanggang 3%) ang ibinabalik sa iyo sa tuwing ikaw ay tumataya. Mas mataas ang iyong VIP level, mas mataas ang unlock rate. Unlocked BUCK/USDT= Taya x 2.5% x Unlock rate%</p><p class=\"leading-7\">Unlock Rate:</p><p class=\"leading-7\">VIP 0-40: 20%</p><p class=\"leading-7\">VIP 41-60: 32%</p><p class=\"leading-7\">VIP 61-80: 40%</p><p class=\"leading-7\">VIP 81-100: 52%</p><p class=\"leading-7\">VIP 101-125: 60%</p>"
+  },
+  "faqSix": {
+    "title": "Ano ang Booster?",
+    "content": "<p class=\"leading-7\">Ang mga Boosters ay nagdodoble ng iyong Rakeback sa loob ng isang oras sa tuwing ang isang referral ay nag-deposito.</p><p class=\"leading-7\">Boosted Unlock Rate:</p><p class=\"leading-7\">Unlock Rate:</p><p class=\"leading-7\">VIP 0-40: 40%</p><p class=\"leading-7\">VIP 41-60: 72%</p><p class=\"leading-7\">VIP 61-80: 80%</p><p class=\"leading-7\">VIP 81-100: 102%</p><p class=\"leading-7\">VIP 101-125: 120%</p>"
+  },
+  "faqSeven": {
+    "title": "Ano ang Bonus Calendar?",
+    "content": "<p class=\"leading-7\">Karamihan sa mga bonus ay ibinabayad na 50% sa iyong Real Balance at 50% sa iyong Bonus Calendar. Ang mga bonus na ibinabayad sa iyong Bonus Calendar ay maaaring i-claim tuwing 8 oras at mawawalan ng bisa sa loob ng 24 na oras kung hindi ma-claim. Tandaan na i-claim ang mga bonus sa iyong Bonus Calendar kahit isang beses sa isang araw upang matiyak na lahat ng iyong gantimpala ay nakolekta!</p>"
+  },
+  "faqEight": {
+    "title": "Ano ang Weekly Bonus?",
+    "content": "<p class=\"leading-7\">Ang Weekly Bonus ay isang eksklusibong benepisyo sa aming website na dinisenyo para sa mga manlalaro na VIP2 at pataas. Ang bonus ay ibinibigay lingguhan tuwing Lunes at mawawalan ng bisa kapag lumabas ang susunod na weekly bonus. Ang laki ng bonus ay nakadepende sa halaga ng taya sa nakaraang linggo, na may minimum na kinakailangan na epektibong taya na {{minWager}} sa nakaraang linggo.</p>"
+  },
+  "faqNine": {
+    "title": "Ano ang Achievements?",
+    "content": "<p class=\"leading-7\">Ang Achievements ay aming paraan ng pagkilala sa iyong aktibidad sa aming platform. Kapag na-claim mo ang iyong achievement bonus, ito ay ibabayad sa iyong Bonus Calendar at maaaring i-claim tuwing 8 oras at mawawalan ng bisa sa loob ng 24 na oras kung hindi ma-claim.</p>"
+  }
+}

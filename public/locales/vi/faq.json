@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Tôi cần bao nhiêu tuổi để đăng ký trên trang web của bạn?",
+    "content": "<p class=\"leading-7\">Bạn phải ít nhất {{faqAge}} tuổi hoặc đủ tuổi trưởng thành theo quy định của khu vực bạn để đăng ký. Bạn cũng phải được phép hợp pháp để chơi trò chơi trực tuyến theo các luật áp dụng cho bạn. Để biết thêm thông tin, vui lòng đọc các điều khoản dịch vụ của chúng tôi.</p><p class=\"leading-7\">Chơi game có thể gây nghiện, và người chơi được khuyên nên kiểm soát bản thân.</p>"
+  },
+  "faqTwo": {
+    "title": "Ví hỗ trợ loại tiền tệ nào?",
+    "content": "<p class=\"leading-7\">Chúng tôi hỗ trợ các loại tiền điện tử chính như {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Tôi làm thế nào để nạp tiền?",
+    "content": "<p class=\"leading-7\">Đi đến trang hồ sơ của bạn và nhấp vào \"Nạp tiền\", chọn loại tiền điện tử bạn muốn, sao chép địa chỉ ví hoặc quét mã QR để thanh toán.</p>"
+  },
+  "faqFour": {
+    "title": "Tôi có thể hoán đổi tiền điện tử của mình trên trang web của bạn không?",
+    "content": "<p class=\"leading-7\">{{siteName}} cung cấp tính năng hoán đổi nơi bạn có thể hoán đổi tiền điện tử của mình một cách an toàn và dễ dàng sang các loại tiền điện tử khác. Tuy nhiên, do lo ngại về việc trộn tiền, tất cả tiền điện tử được nạp vào {{siteName}} có yêu cầu quay vòng 1x, có nghĩa là bạn phải đặt cược với số tiền đã nạp ít nhất 1 lần trước khi bạn có thể hoán đổi nó.</p>"
+  },
+  "faqFive": {
+    "title": "Tôi làm thế nào để rút tiền?",
+    "content": "<p class=\"leading-7\">Đi đến trang hồ sơ của bạn và nhấp vào \"Rút tiền\", nhập địa chỉ ví mà bạn muốn rút tiền đến và số tiền bạn muốn rút. (Xin lưu ý rằng có thể có các khoản phí khác nhau áp dụng theo các blockchain khác nhau)</p>"
+  },
+  "faqSix": {
+    "title": "Số tiền rút tối thiểu cho mỗi loại tiền điện tử là bao nhiêu?",
+    "content": "<p class=\"leading-7\">Do giá trị khác nhau của tiền điện tử cũng như các khoản phí khai thác khác nhau, vui lòng kiểm tra trang rút tiền của bạn để biết số tiền rút tối thiểu liên quan đến từng loại tiền điện tử.</p>"
+  },
+  "faqSeven": {
+    "title": "Mất bao lâu để nạp và rút tiền?",
+    "content": "<p class=\"leading-7\">Mỗi giao dịch trên blockchain yêu cầu một vài chu kỳ để xác nhận.</p><p class=\"leading-7\">Nói chung, mỗi giao dịch yêu cầu từ 5-10 phút trước khi nó có thể được xác nhận bởi mạng blockchain cho chuỗi BTC và ETH; và khoảng 1-2 phút cho chuỗi TRON, TON, SOLANA.</p><p class=\"leading-7\">Nếu bạn gặp bất kỳ vấn đề nào trong quá trình nạp hoặc rút tiền, bạn có thể kiểm tra giao dịch của mình bằng cách sử dụng trình khám phá blockchain tương ứng cho mạng hoặc liên hệ với hỗ trợ trực tiếp của chúng tôi.</p>"
+  },
+  "faqEight": {
+    "title": "Xác nhận giao dịch đến từ đâu?",
+    "content": "<p class=\"leading-7\">Tất cả thông tin xác nhận đến từ blockchain và các thợ mỏ cho blockchain</p>"
+  },
+  "faqNine": {
+    "title": "Các trò chơi của bạn có công bằng không?",
+    "content": "<p class=\"leading-7\">Sự minh bạch, Tin cậy và Công bằng là một phần trong các giá trị cốt lõi của {{gameLink}} và là nền tảng của doanh nghiệp chúng tôi. Đây là lý do tại sao chúng tôi chỉ làm việc với các đối tác trò chơi hàng đầu đáng tin cậy để mang đến cho khách hàng trải nghiệm chất lượng mà họ xứng đáng.</p><p class=\"leading-7\">Tất cả các trò chơi từ các đối tác của chúng tôi đều được kiểm tra nghiêm ngặt về tính ngẫu nhiên bởi các kiểm toán viên độc lập, và được cấp phép bởi các cơ quan quản lý trò chơi, điều này khiến chúng phải trải qua các cuộc kiểm toán thường xuyên về Bộ sinh số ngẫu nhiên của họ.</p>"
+  },
+  "faqTen": {
+    "title": "Tôi nên làm gì nếu trò chơi của tôi bị treo hoặc nếu tôi bị ngắt kết nối?",
+    "content": "<p class=\"leading-7\">Nếu bạn gặp bất kỳ vấn đề kỹ thuật nào, vui lòng thử làm mới trang. Trạng thái trò chơi được nhà cung cấp của chúng tôi lưu lại và bạn nên thấy trạng thái trò chơi trước đó của mình khi bạn kết nối lại.</p>"
+  }
+}

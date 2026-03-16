@@ -1,0 +1,38 @@
+{
+  "goBack": "mine tagasi",
+  "tryAgain": "proovi uuesti",
+  "retry": "Proovi uuesti",
+  "retryConnection": "Proovi ühendust uuesti",
+  "emptyStateNoContent": {
+    "title": "Siin pole veel midagi!",
+    "description": "Tundub, et siin pole praegu sisu. Tule tagasi hiljem või proovi midagi muud."
+  },
+  "failedToLoadPage": {
+    "title": "Midagi läks valesti",
+    "description": "Lehe laadimisel tekkis süsteemiviga. Palun laadige leht uuesti või võtke ühendust toega, kui probleem püsib."
+  },
+  "otherActiveSession": {
+    "title": "Seansi viga!",
+    "description": "Sellelt seadmel juurdepääs on praegu turvakaalutlustel keelatud. See võib olla tingitud teisest sisselogimisest või süsteemiprobleemist. Palun proovige uuesti või kasutage teist seadet."
+  },
+  "noInternetConnection": {
+    "title": "Ups! Olete võrguühenduseta",
+    "description": "Tundub, et te pole internetiga ühendatud. Kontrollige oma Wi-Fi või mobiilset andmesidet ja proovige uuesti, kui olete tagasi online."
+  },
+  "pageNotFound": {
+    "title": "Ups! See leht on puudu",
+    "description": "Tundub, et seda lehte ei eksisteeri või see on liigutatud. Proovige kontrollida URL-i või minge tagasi koju."
+  },
+  "tooManyRequest": {
+    "title": "Oodake! Oleme veidi hõivatud",
+    "description": "Tundub, et meie serverid töötlevad praegu palju. Andke hetk ja proovige uuesti."
+  },
+  "underMaintenance": {
+    "title": "Olemegi varsti tagasi!",
+    "description": "Teeme mõned uuendused, et asjad sujuvalt toimiksid. Tule tagasi varsti!"
+  },
+  "userRestriction": {
+    "title": "Ups! Te ei saa sellele juurde pääseda",
+    "description": "Tundub, et teil pole selle vaatamiseks luba. Kontrollige oma juurdepääsu või pöörduge abi saamiseks."
+  }
+}

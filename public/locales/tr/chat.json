@@ -1,0 +1,13 @@
+{
+  "global": "Küresel",
+  "notifications": "Bildirimler",
+  "support": "Destek",
+  "retry": "Tekrar dene",
+  "customerServiceChatFailedToLoad": "Müşteri hizmetleri sohbeti yüklenemedi",
+  "read": "Oku",
+  "unread": "Okunmamış",
+  "customerService": "Müşteri hizmetleri",
+  "today": "bugün",
+  "earlier": "daha önce",
+  "older": "daha eski"
+}

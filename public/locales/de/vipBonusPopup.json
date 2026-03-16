@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "LEBENSLANGE",
+    "reward": "LEISTUNGEN \n AUSZEICHNUNGEN",
+    "achievements": "Leistungen",
+    "achievementDescription": "Leistungsabzeichen sind Belohnungen, die für das Erreichen neuer Meilensteine und das Überwinden von Herausforderungen vergeben werden. Sie feiern deinen Fortschritt und Erfolg und schalten lustige Überraschungen frei, während du neue Leistungen auf dem Weg erreichst!",
+    "claimDistribution": "Anspruchsverteilung",
+    "claimDistributionDescription": "Deine Belohnungen werden sofort fällig und stehen zur Einlösung aus deinem Einzahlungs-<0>Bonuspool</0> bereit, wenn du eine neue Erfolgsprämie beanspruchst.",
+    "expiration": "Ablauf",
+    "expirationDescription": "Keine – Ansprüche sind verfügbar, solange dein Bonuspool-Guthaben ausreichend ist.",
+    "generalTerms": "Allgemeine Bedingungen",
+    "generalTermsDescription": "Belohnungen werden in USDT berechnet und gutgeschrieben und anschließend zur Bequemlichkeit in deiner bevorzugten Fiat-Währung angezeigt. Bitte beachte, dass Währungsumrechnungen nur ungefähr sind.\n\nDas Casino behält sich das Recht vor, die Berechtigung jederzeit ohne Begründung zu ändern oder zu widerrufen. Missbrauch oder betrügerische Aktivitäten führen zur Disqualifikation von der Aktion."
+  },
+  "luckyNumberSeven": {
+    "title": "Glückszahl \n Sieben",
+    "luckyNumberSeven": "Glückszahl Sieben",
+    "luckyNumberSevenDescription": "Treffe die Glücks-{{numberOne}} und sichere dir einen süßen Bonus! Wenn deine Wett-ID mit {{numberTwo}}, {{numberThree}} oder {{numberFour}} endet, während du berechtigte Slots spielst, erhältst du einen Überraschungsbonus - bis zu {{money}}! Drehe einfach, treffe diese glücklichen Ziffern und lass die guten Zeiten (und Boni) rollen!",
+    "automaticDistribution": "Anspruchsverteilung",
+    "automaticDistributionDescription": "Belohnungen werden nach der Beanspruchung deinem Bonuskalender hinzugefügt.",
+    "winningConditions": "Gewinnbedingungen",
+    "winningConditionsDescription": "Wenn deine Wett-ID mit {{number}} endet, erhältst du automatisch {{percentage}} deines Wettbetrags in deinen Bonuskalender.",
+    "winningConditionsDescription2": "Wenn deine Wett-ID mit {{number}} endet, erhältst du automatisch {{percentage}} deines Wettbetrags in deinen Bonuskalender.",
+    "winningConditionsDescription3": "Wenn deine Wett-ID mit {{number}} endet, erhältst du automatisch {{percentage}} deines Wettbetrags in deinen Bonuskalender.",
+    "expiration": "Ablauf",
+    "expirationDescription": "Keine - Belohnungen werden automatisch an den Kalender gesendet.",
+    "eligibility": "Berechtigung",
+    "eligibilityDescription": "Nur Wetten, die auf {{providerOne}} Soft, Pragmatic Play und {{providerTwo}} Slots platziert werden, qualifizieren sich für diese Aktion.",
+    "generalTerms": "Allgemeine Bedingungen",
+    "generalTermsDescription": "Du kannst jede glückliche {{number}}-Kombination einmal pro Tag gewinnen.\n\nDer Bonusbetrag ist auf {{money}} pro qualifizierender Wett-ID begrenzt.\n\nBelohnungen werden in BUCK/USDT berechnet und gutgeschrieben und dann in deiner bevorzugten Fiat-Währung zur Vereinfachung angezeigt. Bitte beachte, dass Währungsumrechnungen ungefähr sind.\n\nDas Casino behält sich das Recht vor, diese Aktion jederzeit zu ändern oder zu beenden. Missbrauch oder betrügerische Aktivitäten führen zur Disqualifikation von der Aktion."
+  },
+  "mysteryBox": {
+    "title": "MONATLICH",
+    "reward": "MYSTERY \n BOX",
+    "mysteryBox": "Überraschungsbox",
+    "mysteryBoxDescription": "Je mehr du spielst, desto besser sind deine Chancen auf große Gewinne. Öffne deine Überraschungsbox jeden 7. des Monats, um Überraschungsboni zu enthüllen, die auf deiner Aktivität basieren. Drehe, spiele und beanspruche, was im Inneren auf dich wartet!",
+    "claimDistribution": "Anspruchsverteilung",
+    "claimDistributionDescription": "100% auf dein Guthaben",
+    "goldMembersAndAbove": "Goldmitglieder und höher",
+    "yourBalance": "100% auf dein Guthaben",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Der Mindestanspruchsbetrag beträgt {{money}}",
+    "expiration": "Ablauf",
+    "expirationDescription": "Deine Überraschungsbox muss innerhalb von 3 Tagen nach der Vergabe beansprucht werden. Nicht beanspruchte Belohnungen verfallen nach diesem Zeitraum.",
+    "generalTerms": "Allgemeine Bedingungen",
+    "generalTermsDescription": "Belohnungen werden basierend auf der ersten Einzahlung des Nutzers oder in USDT, wenn keine Einzahlung erfolgt, unter Berücksichtigung eines erforderlichen 1x-Umsatzes berechnet und gutgeschrieben. Beträge werden in deiner bevorzugten Fiat-Währung angezeigt; Umrechnungen sind ungefähr.\n\nDas Casino behält sich das Recht vor, die Berechtigung jederzeit ohne Vorankündigung zu ändern oder zu widerrufen. Missbrauch oder Betrug führen zur Disqualifikation."
+  },
+  "TheCannon": {
+    "title": "DAS",
+    "reward": "KANONE",
+    "theCannon": "Die Kanone",
+    "theCannonDescription": "Mach dich bereit, die Kanone loszulassen - unser größtes monatliches Belohnungsevent! Am {{day}}. jedes Monats haben berechtigte Spieler die Chance, ihre Kanone abzufeuern und sich explosive Preise zu sichern.",
+    "claimDistribution": "Anspruchsverteilung",
+    "claimDistributionDescription": "{{percentageOne}} auf dein Guthaben \n {{percentageTwo}} auf deinen Kalender für {{days}} Tage",
+    "goldMembersAndAbove": "Goldmitglieder und höher",
+    "yourBalance": "{{percentage}} auf dein Guthaben",
+    "yourCalendar": "{{percentage}} auf deinen Kalender für {{days}} Tage",
+    "minimumClaimAmount": "Der Mindestanspruchsbetrag beträgt {{money}}",
+    "expiration": "Ablauf",
+    "expirationDescription": "Deine Kanone muss vor der nächsten Nachladung abgefeuert werden. Nicht beanspruchte Belohnungen verfallen zu Beginn des nächsten Zyklus.",
+    "generalTerms": "Allgemeine Bedingungen",
+    "generalTermsDescription": "Belohnungen werden in BUCK/USDT berechnet und gutgeschrieben und dann in deiner bevorzugten Fiat-Währung zur Vereinfachung angezeigt. Bitte beachte, dass Währungsumrechnungen ungefähr sind.\n\nDas Casino behält sich das Recht vor, die Berechtigung jederzeit zu ändern oder zu widerrufen, ohne die Verpflichtung zur Rechtfertigung. Missbrauch oder betrügerische Aktivitäten führen zur Disqualifikation von der Aktion."
+  }
+}

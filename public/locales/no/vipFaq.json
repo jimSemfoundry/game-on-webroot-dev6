@@ -1,0 +1,38 @@
+{
+  "faqOne": {
+    "title": "Hva er Level-Up Bonuser?",
+    "content": "<p class=\"leading-7\">Level up bonus er vår måte å vise takknemlighet til lojale spillere som har vært med oss siden starten. Når spillere går opp VIP-nivåene, låser de opp høyere level up belønninger.</p>"
+  },
+  "faqTwo": {
+    "title": "Hva er Daglig Cashback?",
+    "content": "<p class=\"leading-7\">Daglig Cashback vil bli tildelt spillere som har hatt tap i forhold til sitt innskuddsbeløp. Denne bonusen utstedes daglig som en prosentandel av spillerens tap. Daglig cashback-prosent vil øke med dine VIP-nivåer, opp til maksimalt 40% cashback, den høyeste cashbacken noe sted. Vennligst merk at denne bonusen kun er for spillere som er i en netto tap-posisjon.</p>"
+  },
+  "faqThree": {
+    "title": "Hva er Erobringer/Oppdrag?",
+    "content": "<p class=\"leading-7\">Erobringer er daglige oppdrag som tilfeldig gis til spillere for å tjene ekstra belønninger når de spiller på vår nettside. Erobringsbelønninger må kreves innen 24 timer før neste syklus og vil utløpe hvis de ikke kreves. Erobringsbelønninger utbetales i BUCK/USDT og kan konverteres til din valgte kryptovaluta via vår swap-funksjon.</p>"
+  },
+  "faqFour": {
+    "title": "Hva er Turnering Belønninger?",
+    "content": "<p class=\"leading-7\">Turnering Belønninger er premier gitt for fremragende prestasjoner i konkurranser. Turnering Belønninger vil akkumuleres til de kreves og har ingen utløpsdato. Turnering belønninger utbetales i BUCK/USDT og kan konverteres til din valgte kryptovaluta via vår swap-funksjon.</p>"
+  },
+  "faqFive": {
+    "title": "Hva er Super Rakeback?",
+    "content": "<p class=\"leading-7\">Super Rakeback er vår mekanisme for å låse opp dine innskuddsbonuser. En prosentandel av ditt spill (opptil 3%) returneres til deg hver gang du plasserer et spill. Jo høyere VIP-nivå, jo høyere låserate. Låste BUCK/USDT= Spill x 2.5% x Låserate%</p><p class=\"leading-7\">Låserate:</p><p class=\"leading-7\">VIP 0-40: 20%</p><p class=\"leading-7\">VIP 41-60: 32%</p><p class=\"leading-7\">VIP 61-80: 40%</p><p class=\"leading-7\">VIP 81-100: 52%</p><p class=\"leading-7\">VIP 101-125: 60%</p>"
+  },
+  "faqSix": {
+    "title": "Hva er en Booster?",
+    "content": "<p class=\"leading-7\">Boostere dobler din Rakeback i en time hver gang en henvisning gjør et innskudd.</p><p class=\"leading-7\">Boostet Låserate:</p><p class=\"leading-7\">Låserate:</p><p class=\"leading-7\">VIP 0-40: 40%</p><p class=\"leading-7\">VIP 41-60: 72%</p><p class=\"leading-7\">VIP 61-80: 80%</p><p class=\"leading-7\">VIP 81-100: 102%</p><p class=\"leading-7\">VIP 101-125: 120%</p>"
+  },
+  "faqSeven": {
+    "title": "Hva er Bonuskalenderen?",
+    "content": "<p class=\"leading-7\">De fleste bonuser utbetales 50% til din Reelle Balanse og 50% til din Bonuskalender. Bonuser utbetalt til din Bonuskalender kan kreves hver 8. time og utløper etter 24 timer hvis de ikke kreves. Husk å kreve bonusene i din Bonuskalender minst en gang om dagen for å sikre at alle belønningene dine blir samlet!</p>"
+  },
+  "faqEight": {
+    "title": "Hva er Ukentlig Bonus?",
+    "content": "<p class=\"leading-7\">Ukentlig Bonus er en eksklusiv fordel på vår nettside designet for spillere som er VIP2 og oppover. Bonusen utstedes ukentlig på mandager og utløper når den neste ukentlige bonusen kommer ut. Størrelsen på bonusen avhenger av beløpet som er spillt i løpet av den siste uken, med et effektivt minimum spillkrav på {{minWager}} i løpet av den siste uken.</p>"
+  },
+  "faqNine": {
+    "title": "Hva er Prestasjoner?",
+    "content": "<p class=\"leading-7\">Prestasjoner er vår måte å anerkjenne din aktivitet på plattformen vår. Når du krever din prestasjonsbonus, vil den bli utbetalt til din Bonuskalender og kan kreves hver 8. time og utløper etter 24 timer hvis den ikke kreves.</p>"
+  }
+}

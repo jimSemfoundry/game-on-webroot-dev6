@@ -1,0 +1,38 @@
+{
+  "goBack": "Bumalik",
+  "tryAgain": "Subukan Muli",
+  "retry": "Ulitin",
+  "retryConnection": "Ulitin ang Koneksyon",
+  "emptyStateNoContent": {
+    "title": "Walang Dito Pa!",
+    "description": "Mukhang wala pang nilalaman dito sa ngayon. Bumalik mamaya o subukan ang ibang bagay."
+  },
+  "failedToLoadPage": {
+    "title": "May Nangyaring Mali",
+    "description": "Nagkaroon ng error sa sistema habang naglo-load ng pahina. Pakireload ang pahina, o makipag-ugnayan sa suporta kung patuloy ang isyu."
+  },
+  "otherActiveSession": {
+    "title": "Error sa Session!",
+    "description": "Ang pag-access mula sa device na ito ay kasalukuyang hindi available para sa mga dahilan ng seguridad. Maaaring ito ay dahil sa ibang pag-login o isyu sa sistema. Pakisubukan muli o gumamit ng ibang device."
+  },
+  "noInternetConnection": {
+    "title": "Oops! Ikaw ay Offline",
+    "description": "Mukhang hindi ka nakakonekta sa internet. Suriin ang iyong Wi-Fi o mobile data at subukan muli kapag ikaw ay online na."
+  },
+  "pageNotFound": {
+    "title": "Oops! Nawawala ang Pahina na Ito",
+    "description": "Mukhang hindi umiiral ang pahinang ito o nailipat ito. Subukan ang pag-check sa URL o bumalik sa bahay."
+  },
+  "tooManyRequest": {
+    "title": "Sandali Lang! Medyo Abala Kami",
+    "description": "Mukhang maraming hinahawakan ang aming mga server sa ngayon. Maghintay ng kaunti at subukan muli."
+  },
+  "underMaintenance": {
+    "title": "Babalik Kami Kaagad!",
+    "description": "Gumagawa kami ng ilang mga update upang mapanatiling maayos ang takbo ng mga bagay. Bumalik kaagad!"
+  },
+  "userRestriction": {
+    "title": "Oops! Hindi Mo Ma-access Ito",
+    "description": "Mukhang wala kang pahintulot upang tingnan ito. Suriin muli ang iyong access o humingi ng tulong."
+  }
+}

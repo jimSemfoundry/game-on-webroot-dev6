@@ -1,0 +1,13 @@
+{
+  "global": "Globaalne",
+  "notifications": "Teavitused",
+  "support": "Tugi",
+  "retry": "Proovi uuesti",
+  "customerServiceChatFailedToLoad": "Klienditeeninduse vestlus ei laadinud",
+  "read": "Loe",
+  "unread": "Lugemata",
+  "customerService": "Klienditeenindus",
+  "today": "täna",
+  "earlier": "varem",
+  "older": "vanemad"
+}

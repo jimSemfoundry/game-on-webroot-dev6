@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "LIFETIME",
+    "reward": "REALIZĂRI \n PREMIU",
+    "achievements": "Realizări",
+    "achievementDescription": "Premiile pentru realizări sunt recompense oferite pentru atingerea de noi repere și înfruntarea provocărilor. Ele sărbătoresc progresul și succesul tău, deblocând surprize distractive pe măsură ce atingi noi realizări pe parcurs!",
+    "claimDistribution": "Distribuția revendicărilor",
+    "claimDistributionDescription": "Recompensele tale sunt acordate instantaneu și devin disponibile pentru revendicare din <0>pool-ul de bonus</0> al depunerii de fiecare dată când revendici o nouă recompensă de realizare.",
+    "expiration": "Expirare",
+    "expirationDescription": "Niciuna - revendicările sunt disponibile atât timp cât soldul Bonus Pool este suficient.",
+    "generalTerms": "Termeni Generali",
+    "generalTermsDescription": "Recompensele sunt calculate și creditate în USDT, apoi afișate în moneda fiat preferată pentru comoditate. Te rugăm să reții că conversiile valutare sunt aproximative.\n\nCazinoul își rezervă dreptul de a modifica sau revoca eligibilitatea în orice moment fără obligația de a justifica. Orice abuz sau activitate frauduloasă va duce la descalificarea din promoție."
+  },
+  "luckyNumberSeven": {
+    "title": "Numărul Norocos \n Șapte",
+    "luckyNumberSeven": "Numărul Norocos Șapte",
+    "luckyNumberSevenDescription": "Lovește numerele norocoase {{numberOne}} și obține un bonus dulce! Dacă ID-ul tău de pariu se termină în {{numberTwo}}, {{numberThree}} sau {{numberFour}} în timp ce joci sloturi eligibile, vei primi un bonus surpriză - de până la {{money}}! Doar rotește, lovește acele cifre norocoase și lasă distracția (și bonusurile) să curgă!",
+    "automaticDistribution": "Distribuția revendicărilor",
+    "automaticDistributionDescription": "Recompensele sunt adăugate în calendarul tău de bonusuri după revendicare.",
+    "winningConditions": "Condiții de câștig",
+    "winningConditionsDescription": "Dacă ID-ul tău de pariu se termină în {{number}}, vei primi {{percentage}} din suma ta de pariu automat în calendarul tău de bonusuri.",
+    "winningConditionsDescription2": "Dacă ID-ul tău de pariu se termină în {{number}}, vei primi {{percentage}} din suma ta de pariu automat în calendarul tău de bonusuri.",
+    "winningConditionsDescription3": "Dacă ID-ul tău de pariu se termină în {{number}}, vei primi {{percentage}} din suma ta de pariu automat în calendarul tău de bonusuri.",
+    "expiration": "Expirare",
+    "expirationDescription": "Niciuna - Recompensele sunt trimise automat în calendar.",
+    "eligibility": "Eligibilitate",
+    "eligibilityDescription": "Numai pariurile plasate pe sloturile {{providerOne}} Soft, Pragmatic Play și {{providerTwo}} se califică pentru această promovare.",
+    "generalTerms": "Termeni Generali",
+    "generalTermsDescription": "Poți câștiga fiecare combinație norocoasă {{number}} o dată pe zi.\n\n Suma bonusului este limitată la {{money}} per ID de pariu calificat.\n\n Recompensele sunt calculate și creditate în BUCK/USDT, apoi afișate în moneda ta fiat preferată pentru comoditate. Te rugăm să reții că, conversiile valutare sunt aproximative.\n\n Casino-ul își rezervă dreptul de a modifica sau de a încheia această promovare în orice moment. Abuzul sau activitatea frauduloasă va duce la descalificarea din promovare."
+  },
+  "mysteryBox": {
+    "title": "LUNAR",
+    "reward": "BOXA \n MISTERIOASĂ",
+    "mysteryBox": "Cutia Misterioasă",
+    "mysteryBoxDescription": "Cu cât joci mai mult, cu atât șansele tale de a câștiga mare sunt mai bune. Deschide-ți Cutia Misterioasă în fiecare zi de 7 a lunii pentru a dezvălui bonusuri surpriză adaptate activității tale. Rotește, joacă și revendică ce te așteaptă în interior!",
+    "claimDistribution": "Distribuția revendicărilor",
+    "claimDistributionDescription": "100% în soldul tău",
+    "goldMembersAndAbove": "Membri Aurii și deasupra",
+    "yourBalance": "100% în soldul tău",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Suma minimă de revendicat este {{money}}",
+    "expiration": "Expirare",
+    "expirationDescription": "Cutia ta misterioasă trebuie revendicată în termen de 3 zile de la acordare. Recompensele ne-revendicate vor expira după această perioadă.",
+    "generalTerms": "Termeni Generali",
+    "generalTermsDescription": "Recompensele sunt calculate și creditate pe baza primei depuneri a utilizatorului sau în USDT dacă nu s-a efectuat nicio depunere, supuse unei cerințe de rulaj de 1x. Sumele sunt afișate în moneda ta fiat preferată; conversiile sunt aproximative.\n\n Casino-ul își rezervă dreptul de a modifica sau revoca eligibilitatea în orice moment fără notificare. Orice abuz sau fraudă va duce la descalificare."
+  },
+  "TheCannon": {
+    "title": "CANNONUL",
+    "reward": "CANNONUL",
+    "theCannon": "Cannonul",
+    "theCannonDescription": "Pregătește-te să dezlănțui Cannonul - cel mai mare eveniment de recompense lunare! În fiecare {{day}} a fiecărei luni, jucătorii eligibili au șansa de a trage cu cannonul și de a exploda spre premii explozive.",
+    "claimDistribution": "Distribuția revendicărilor",
+    "claimDistributionDescription": "{{percentageOne}} în soldul tău \n {{percentageTwo}} în calendarul tău timp de {{days}} zile",
+    "goldMembersAndAbove": "Membri Aurii și deasupra",
+    "yourBalance": "{{percentage}} în soldul tău",
+    "yourCalendar": "{{percentage}} în calendarul tău timp de {{days}} zile",
+    "minimumClaimAmount": "Suma minimă de revendicat este {{money}}",
+    "expiration": "Expirare",
+    "expirationDescription": "Cannonul tău trebuie să fie tras înainte de următoarea reîncărcare. Recompensele ne-revendicate vor expira la începutul următorului ciclu.",
+    "generalTerms": "Termeni Generali",
+    "generalTermsDescription": "Recompensele sunt calculate și creditate în BUCK/USDT, apoi afișate în moneda ta fiat preferată pentru comoditate. Te rugăm să reții că, conversiile valutare sunt aproximative.\n\n Casino-ul își rezervă dreptul de a modifica sau revoca eligibilitatea în orice moment, fără obligația de a justifica. Orice abuz sau activitate frauduloasă va duce la descalificarea din promovare."
+  }
+}

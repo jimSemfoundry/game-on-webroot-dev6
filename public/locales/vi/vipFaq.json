@@ -1,0 +1,38 @@
+{
+  "faqOne": {
+    "title": "Tiền thưởng Level-Up là gì?",
+    "content": "<p class=\"leading-7\">Tiền thưởng level up là cách chúng tôi thể hiện sự trân trọng đối với những người chơi trung thành đã đồng hành cùng chúng tôi từ những ngày đầu. Khi người chơi nâng cấp lên các cấp VIP, họ sẽ mở khóa những phần thưởng level up cao hơn.</p>"
+  },
+  "faqTwo": {
+    "title": "Cashback hàng ngày là gì?",
+    "content": "<p class=\"leading-7\">Cashback hàng ngày sẽ được trao cho những người chơi chịu thua lỗ so với số tiền gửi của họ. Tiền thưởng này được phát hàng ngày dưới dạng phần trăm của số tiền thua lỗ của người chơi. Phần trăm cashback hàng ngày sẽ tăng lên theo các cấp VIP của bạn, tối đa lên đến 40% cashback, mức cashback cao nhất hiện có. Xin lưu ý rằng tiền thưởng này chỉ dành cho những người chơi đang ở trong tình trạng thua lỗ ròng.</p>"
+  },
+  "faqThree": {
+    "title": "Cuộc chinh phục/Nhiệm vụ là gì?",
+    "content": "<p class=\"leading-7\">Cuộc chinh phục là những nhiệm vụ hàng ngày được giao ngẫu nhiên cho người chơi để họ kiếm thêm phần thưởng khi chơi trên trang web của chúng tôi. Phần thưởng chinh phục phải được yêu cầu trong vòng 24 giờ trước khi chu kỳ tiếp theo bắt đầu và sẽ hết hạn nếu không được yêu cầu. Phần thưởng chinh phục được trả bằng BUCK/USDT và có thể được chuyển đổi sang loại tiền điện tử mà bạn chọn thông qua chức năng hoán đổi của chúng tôi.</p>"
+  },
+  "faqFour": {
+    "title": "Phần thưởng giải đấu là gì?",
+    "content": "<p class=\"leading-7\">Phần thưởng giải đấu là những giải thưởng được trao cho những thành tích xuất sắc trong các cuộc thi. Phần thưởng giải đấu sẽ tích lũy cho đến khi được yêu cầu và không có ngày hết hạn. Phần thưởng giải đấu được trả bằng BUCK/USDT và có thể được chuyển đổi sang loại tiền điện tử mà bạn chọn thông qua chức năng hoán đổi của chúng tôi.</p>"
+  },
+  "faqFive": {
+    "title": "Super Rakeback là gì?",
+    "content": "<p class=\"leading-7\">Super Rakeback là cơ chế của chúng tôi để mở khóa tiền thưởng gửi của bạn. Một phần trăm số tiền cược của bạn (tối đa 3%) sẽ được trả lại cho bạn mỗi khi bạn đặt cược. Cấp VIP của bạn càng cao, tỷ lệ mở khóa càng cao. BUCK/USDT đã mở khóa = Cược x 2.5% x Tỷ lệ mở khóa%</p><p class=\"leading-7\">Tỷ lệ mở khóa:</p><p class=\"leading-7\">VIP 0-40: 20%</p><p class=\"leading-7\">VIP 41-60: 32%</p><p class=\"leading-7\">VIP 61-80: 40%</p><p class=\"leading-7\">VIP 81-100: 52%</p><p class=\"leading-7\">VIP 101-125: 60%</p>"
+  },
+  "faqSix": {
+    "title": "Booster là gì?",
+    "content": "<p class=\"leading-7\">Boosters gấp đôi Rakeback của bạn trong một giờ mỗi khi một người giới thiệu thực hiện một khoản gửi tiền.</p><p class=\"leading-7\">Tỷ lệ mở khóa được tăng cường:</p><p class=\"leading-7\">Tỷ lệ mở khóa:</p><p class=\"leading-7\">VIP 0-40: 40%</p><p class=\"leading-7\">VIP 41-60: 72%</p><p class=\"leading-7\">VIP 61-80: 80%</p><p class=\"leading-7\">VIP 81-100: 102%</p><p class=\"leading-7\">VIP 101-125: 120%</p>"
+  },
+  "faqSeven": {
+    "title": "Lịch thưởng là gì?",
+    "content": "<p class=\"leading-7\">Hầu hết các tiền thưởng được trả 50% vào Số dư thực của bạn và 50% vào Lịch thưởng của bạn. Các tiền thưởng được trả vào Lịch thưởng của bạn có thể được yêu cầu mỗi 8 giờ và sẽ hết hạn trong 24 giờ nếu không được yêu cầu. Hãy nhớ yêu cầu các tiền thưởng trong Lịch thưởng của bạn ít nhất một lần mỗi ngày để đảm bảo rằng tất cả các phần thưởng của bạn được thu thập!</p>"
+  },
+  "faqEight": {
+    "title": "Tiền thưởng hàng tuần là gì?",
+    "content": "<p class=\"leading-7\">Tiền thưởng hàng tuần là một đặc quyền độc quyền trên trang web của chúng tôi dành cho những người chơi từ VIP2 trở lên. Tiền thưởng được phát hàng tuần vào thứ Hai và hết hạn khi tiền thưởng hàng tuần tiếp theo được phát hành. Kích thước của tiền thưởng phụ thuộc vào số tiền đã cược trong tuần trước, với yêu cầu cược hiệu quả tối thiểu là {{minWager}} trong tuần trước.</p>"
+  },
+  "faqNine": {
+    "title": "Thành tựu là gì?",
+    "content": "<p class=\"leading-7\">Thành tựu là cách chúng tôi công nhận hoạt động của bạn trên nền tảng của chúng tôi. Khi bạn yêu cầu tiền thưởng thành tựu của mình, nó sẽ được trả vào Lịch thưởng của bạn và có thể được yêu cầu mỗi 8 giờ và sẽ hết hạn trong 24 giờ nếu không được yêu cầu.</p>"
+  }
+}

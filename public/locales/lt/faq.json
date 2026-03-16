@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Kiek man metų reikia, kad galėčiau užsiregistruoti jūsų svetainėje?",
+    "content": "<p class=\"leading-7\">Jums turi būti bent {{faqAge}} metų arba pilnametystės amžius jūsų jurisdikcijoje, kad galėtumėte užsiregistruoti. Taip pat turite būti teisėtai leidžiama žaisti internetinius žaidimus pagal jums taikomas įstatymus. Daugiau informacijos rasite mūsų paslaugų teikimo sąlygose.</p><p class=\"leading-7\">Žaidimai gali sukelti priklausomybę, todėl žaidėjams patariama laikytis savikontrolės.</p>"
+  },
+  "faqTwo": {
+    "title": "Kokias valiutas palaiko piniginė?",
+    "content": "<p class=\"leading-7\">Mes palaikome pagrindines kriptovaliutas, tokias kaip {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Kaip aš galiu įnešti pinigus?",
+    "content": "<p class=\"leading-7\">Eikite į savo profilio puslapį ir spustelėkite \"Įnešti\", pasirinkite norimą kriptovaliutą, nukopijuokite piniginės adresą arba nuskenuokite QR kodą mokėjimui.</p>"
+  },
+  "faqFour": {
+    "title": "Ar galiu keisti savo kriptovaliutas jūsų svetainėje?",
+    "content": "<p class=\"leading-7\">{{siteName}} siūlo keitimo funkciją, kur galite saugiai ir lengvai keisti savo kriptovaliutas į kitas kriptovaliutas. Tačiau dėl monetų maišymo problemų, visos kriptovaliutos, įneštos į {{siteName}}, turi 1x apyvartos reikalavimą, tai reiškia, kad turite lažintis su savo įnešamais pinigais bent 1 kartą prieš galėdami jas pakeisti.</p>"
+  },
+  "faqFive": {
+    "title": "Kaip aš galiu išsiimti pinigus?",
+    "content": "<p class=\"leading-7\">Eikite į savo profilio puslapį ir spustelėkite \"Išsiimti\", įveskite piniginės adresą, į kurį norite išsiimti, ir sumą, kurią norite išsiimti. (Atkreipkite dėmesį, kad gali būti taikomi skirtingi mokesčiai, priklausomai nuo skirtingų blokų grandinių)</p>"
+  },
+  "faqSix": {
+    "title": "Kokia yra minimali išsiėmimo suma kiekvienai kriptovaliutai?",
+    "content": "<p class=\"leading-7\">Dėl skirtingos kriptovaliutų vertės ir skirtingų kasybos mokesčių, prašome patikrinti savo išsiėmimo puslapį dėl minimalių išsiėmimo sumų, taikomų kiekvienai kriptovaliutai.</p>"
+  },
+  "faqSeven": {
+    "title": "Kiek laiko užtrunka įnešti ir išsiimti pinigus?",
+    "content": "<p class=\"leading-7\">Kiekvienai operacijai blokų grandinėje reikia kelių ciklų patvirtinimui.</p><p class=\"leading-7\">Bendrai kalbant, kiekvienai operacijai reikia 5-10 minučių, kol ji bus patvirtinta blokų grandinės tinklo BTC ir ETH grandinėje; ir apie 1-2 minutes TRON, TON, SOLANA grandinėje.</p><p class=\"leading-7\">Jei susiduriate su bet kokiomis problemomis įnešant ar išsiimant, galite patikrinti savo operaciją naudodami atitinkamą blokų grandinės naršyklę arba susisiekti su mūsų tiesiogine parama.</p>"
+  },
+  "faqEight": {
+    "title": "Iš kur gaunami operacijų patvirtinimai?",
+    "content": "<p class=\"leading-7\">Visi patvirtinimo duomenys gaunami iš blokų grandinės ir minerų, dirbančių su blokų grandine</p>"
+  },
+  "faqNine": {
+    "title": "Ar jūsų žaidimai yra sąžiningi?",
+    "content": "<p class=\"leading-7\">Skaidrumas, pasitikėjimas ir sąžiningumas yra {{gameLink}} pagrindinės vertybės ir mūsų verslo pamatas. Būtent todėl mes dirbame tik su patikimais aukščiausios klasės žaidimų partneriais, kad suteiktume savo klientams kokybišką patirtį, kurios jie nusipelno.</p><p class=\"leading-7\">Visi mūsų partnerių žaidimai yra kruopščiai tikrinami dėl atsitiktinumo nepriklausomų auditorijų, ir jie yra licencijuoti žaidimų reguliuotojų, kurie juos nuolat tikrina dėl jų Atsitiktinių Skaičių Generatoriaus.</p>"
+  },
+  "faqTen": {
+    "title": "Ką turėčiau daryti, jei mano žaidimas užstringa arba jei atsijungiu?",
+    "content": "<p class=\"leading-7\">Jei susiduriate su bet kokiomis techninėmis problemomis, pabandykite atnaujinti puslapį. Žaidimų būsenos yra išsaugomos mūsų tiekėjų, ir turėtumėte matyti savo ankstesnę žaidimo būseną, kai vėl prisijungsite.</p>"
+  }
+}

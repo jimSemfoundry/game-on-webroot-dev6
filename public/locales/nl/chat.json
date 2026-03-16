@@ -1,0 +1,13 @@
+{
+  "global": "Globaal",
+  "notifications": "Meldingen",
+  "support": "Ondersteuning",
+  "retry": "Opnieuw proberen",
+  "customerServiceChatFailedToLoad": "De chat van de klantenservice kon niet worden geladen",
+  "read": "Lezen",
+  "unread": "Ongelezen",
+  "customerService": "Klantenservice",
+  "today": "vandaag",
+  "earlier": "eerder",
+  "older": "ouder"
+}

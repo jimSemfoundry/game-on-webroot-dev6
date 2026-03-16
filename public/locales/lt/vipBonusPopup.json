@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "GYVENIMO",
+    "reward": "PASIEKIMAI \n APDOVANOJIMAI",
+    "achievements": "Pasiekimai",
+    "achievementDescription": "Pasiekimų apdovanojimai yra apdovanojimai, skiriami už naujų etapų pasiekimą ir iššūkių įveikimą. Jie švenčia jūsų pažangą ir sėkmę, atrakindami smagius siurprizus, kai pasiekiate naujų laimėjimų!",
+    "claimDistribution": "Reikalavimo paskirstymas",
+    "claimDistributionDescription": "Jūsų atlygis iš karto įgyjamas ir tampa prieinamas atsiimti iš jūsų įmokos <0>bonusų fondo</0> kiekvieną kartą, kai atsiimate naują pasiekimo atlygį.",
+    "expiration": "Galiojimas",
+    "expirationDescription": "Nėra – atsiėmimai galimi, kol Bonus Pool balansas pakankamas.",
+    "generalTerms": "Bendros sąlygos",
+    "generalTermsDescription": "Atlygiai apskaičiuojami ir įskaitomi USDT, o vėliau patogumui rodomi jūsų pageidaujama fiat valiuta. Atkreipkite dėmesį, kad valiutų konvertavimas yra apytikslis.\n\nKazino pasilieka teisę bet kada keisti arba atšaukti tinkamumą be pareigos pagrįsti. Bet koks piktnaudžiavimas ar sukčiavimas lems diskvalifikaciją iš akcijos."
+  },
+  "luckyNumberSeven": {
+    "title": "Laimingas skaičius \n Septyni",
+    "luckyNumberSeven": "Laimingas skaičius Septyni",
+    "luckyNumberSevenDescription": "Pasiekite laimingus {{numberOne}} ir gauti saldžią premiją! Jei jūsų statymo ID baigiasi {{numberTwo}}, {{numberThree}} arba {{numberFour}} žaidžiant tinkamus lošimo automatus, gausite siurprizo premiją - iki {{money}}! Tiesiog suktelėkite, pataikykite į tuos laimingus skaičius ir leiskite geriems laikams (ir premijoms) vykti!",
+    "automaticDistribution": "Reikalavimo paskirstymas",
+    "automaticDistributionDescription": "Apdovanojimai pridedami prie jūsų premijų kalendoriaus po reikalavimo.",
+    "winningConditions": "Laimėjimo sąlygos",
+    "winningConditionsDescription": "Jei jūsų statymo ID baigiasi {{number}}, automatiškai gausite {{percentage}} nuo savo statymo sumos į savo premijų kalendorių.",
+    "winningConditionsDescription2": "Jei jūsų statymo ID baigiasi {{number}}, automatiškai gausite {{percentage}} nuo savo statymo sumos į savo premijų kalendorių.",
+    "winningConditionsDescription3": "Jei jūsų statymo ID baigiasi {{number}}, automatiškai gausite {{percentage}} nuo savo statymo sumos į savo premijų kalendorių.",
+    "expiration": "Galiojimas",
+    "expirationDescription": "Nėra - apdovanojimai automatiškai siunčiami į kalendorių.",
+    "eligibility": "Tinkamumas",
+    "eligibilityDescription": "Tik statymai, atlikti ant {{providerOne}} Soft, Pragmatic Play ir {{providerTwo}} lošimo automatų, atitinka šią akciją.",
+    "generalTerms": "Bendros sąlygos",
+    "generalTermsDescription": "Kiekvieną laimingą {{number}} kombinaciją galite laimėti kartą per dieną.\n\nPremijos suma yra ribojama iki {{money}} už kvalifikuotą statymo ID.\n\nApdovanojimai skaičiuojami ir kredituojami BUCK/USDT, tada rodomi jūsų pageidaujamoje fiat valiutoje patogumui. Prašome atkreipti dėmesį, kad valiutų konversijos yra apytikslės.\n\nKazino pasilieka teisę bet kuriuo metu keisti arba nutraukti šią akciją. Piktnaudžiavimas ar sukčiavimas sukels diskvalifikaciją iš akcijos."
+  },
+  "mysteryBox": {
+    "title": "MĖNESIO",
+    "reward": "MISTINIS \n DĖŽUTĖ",
+    "mysteryBox": "Mistinė dėžutė",
+    "mysteryBoxDescription": "Kuo daugiau žaidžiate, tuo geresnės jūsų galimybės laimėti didelius prizus. Atidarykite savo mistinę dėžutę kiekvieno mėnesio 7-ą dieną, kad atskleistumėte siurprizo premijas, pritaikytas jūsų veiklai. Sukite, žaiskite ir reikalaukite to, kas laukia viduje!",
+    "claimDistribution": "Reikalavimo paskirstymas",
+    "claimDistributionDescription": "100% į jūsų balansą",
+    "goldMembersAndAbove": "Aukso nariai ir aukščiau",
+    "yourBalance": "100% į jūsų balansą",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Minimalus reikalavimo suma yra {{money}}",
+    "expiration": "Galiojimas",
+    "expirationDescription": "Jūsų mistinė dėžutė turi būti reikalaujama per 3 dienas po jos suteikimo. Nepriklausomi apdovanojimai pasibaigs po šio laikotarpio.",
+    "generalTerms": "Bendros sąlygos",
+    "generalTermsDescription": "Apdovanojimai skaičiuojami ir kredituojami pagal vartotojo pirmąjį įnašą arba USDT, jei įnašo nebuvo, taikant 1x apyvartą. Sumos rodomos jūsų pageidaujamoje fiat valiutoje; konversijos yra apytikslės.\n\nKazino pasilieka teisę bet kuriuo metu keisti arba atšaukti tinkamumą be įspėjimo. Bet koks piktnaudžiavimas ar sukčiavimas sukels diskvalifikaciją."
+  },
+  "TheCannon": {
+    "title": "KANONAS",
+    "reward": "KANONAS",
+    "theCannon": "Kanonas",
+    "theCannonDescription": "Pasiruoškite paleisti Kanoną - mūsų didžiausią mėnesinį apdovanojimų renginį! Kiekvieno mėnesio {{day}}-ą dieną tinkami žaidėjai turi galimybę paleisti savo kanoną ir iššauti į sprogstamus prizus.",
+    "claimDistribution": "Reikalavimo paskirstymas",
+    "claimDistributionDescription": "{{percentageOne}} į jūsų balansą \n {{percentageTwo}} į jūsų kalendorių {{days}} dienoms",
+    "goldMembersAndAbove": "Aukso nariai ir aukščiau",
+    "yourBalance": "{{percentage}} į jūsų balansą",
+    "yourCalendar": "{{percentage}} į jūsų kalendorių {{days}} dienoms",
+    "minimumClaimAmount": "Minimalus reikalavimo suma yra {{money}}",
+    "expiration": "Galiojimas",
+    "expirationDescription": "Jūsų kanonas turi būti paleistas prieš kitą pakrovimą. Nepriklausomi apdovanojimai pasibaigs kitame cikle.",
+    "generalTerms": "Bendros sąlygos",
+    "generalTermsDescription": "Apdovanojimai skaičiuojami ir kredituojami BUCK/USDT, tada rodomi jūsų pageidaujamoje fiat valiutoje patogumui. Prašome atkreipti dėmesį, kad valiutų konversijos yra apytikslės.\n\nKazino pasilieka teisę bet kuriuo metu keisti arba atšaukti tinkamumą, nesuteikdama pareigos pateikti paaiškinimus. Bet koks piktnaudžiavimas ar sukčiavimas sukels diskvalifikaciją iš akcijos."
+  }
+}

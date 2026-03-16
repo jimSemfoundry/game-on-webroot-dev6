@@ -1,0 +1,13 @@
+{
+  "global": "Globálny",
+  "notifications": "Upozornenia",
+  "support": "Podpora",
+  "retry": "Skúsiť znova",
+  "customerServiceChatFailedToLoad": "Chat zákazníckej podpory sa nepodarilo načítať",
+  "read": "Prečítané",
+  "unread": "Neprečítané",
+  "customerService": "Zákaznícky servis",
+  "today": "dnes",
+  "earlier": "skôr",
+  "older": "staršie"
+}

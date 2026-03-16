@@ -1,0 +1,13 @@
+{
+  "global": "Global",
+  "notifications": "Notifikasi",
+  "support": "Dukungan",
+  "retry": "Coba lagi",
+  "customerServiceChatFailedToLoad": "Obrolan layanan pelanggan gagal dimuat",
+  "read": "Baca",
+  "unread": "Belum dibaca",
+  "customerService": "Layanan pelanggan",
+  "today": "hari ini",
+  "earlier": "sebelumnya",
+  "older": "lebih lama"
+}

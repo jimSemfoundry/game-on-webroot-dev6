@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Qual a idade mínima para me registrar em seu site?",
+    "content": "<p class=\"leading-7\">Você deve ter pelo menos {{faqAge}} anos ou a idade de maioridade em sua jurisdição para se registrar. Você também deve ser legalmente permitido a jogar jogos online de acordo com as leis que se aplicam a você. Para mais informações, por favor, leia nossos termos de serviço.</p><p class=\"leading-7\">O jogo pode ser viciante, e os jogadores são aconselhados a exercer autocontrole.</p>"
+  },
+  "faqTwo": {
+    "title": "Qual moeda o wallet suporta?",
+    "content": "<p class=\"leading-7\">Nós suportamos principais criptomoedas como {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Como faço para depositar?",
+    "content": "<p class=\"leading-7\">Vá para sua página de perfil e clique em \"Depositar\", selecione a criptomoeda de sua escolha, copie o endereço da wallet ou escaneie o código QR para pagamento.</p>"
+  },
+  "faqFour": {
+    "title": "Posso trocar minhas criptomoedas em seu site?",
+    "content": "<p class=\"leading-7\">{{siteName}} oferece um recurso de troca onde você pode trocar suas criptomoedas de forma segura e fácil por outras criptomoedas. No entanto, devido a preocupações com mistura de moedas, todas as criptos depositadas em {{siteName}} têm um requisito de rollover de 1x, o que significa que você deve apostar com seus fundos depositados pelo menos 1 vez antes de poder trocá-los.</p>"
+  },
+  "faqFive": {
+    "title": "Como faço para retirar?",
+    "content": "<p class=\"leading-7\">Vá para sua página de perfil e clique em \"Retirar\", insira o endereço da wallet para a qual deseja retirar e o valor que deseja retirar. (Por favor, note que podem haver diferentes taxas impostas de acordo com as diferentes blockchains)</p>"
+  },
+  "faqSix": {
+    "title": "Qual é o valor mínimo de retirada para cada criptomoeda?",
+    "content": "<p class=\"leading-7\">Devido ao valor diferente das criptomoedas, bem como às diferentes taxas de mineração envolvidas, verifique sua página de retirada para os valores mínimos de retirada referentes a cada criptomoeda.</p>"
+  },
+  "faqSeven": {
+    "title": "Quanto tempo leva para depositar e retirar?",
+    "content": "<p class=\"leading-7\">Cada transação na blockchain requer vários ciclos para ser confirmada.</p><p class=\"leading-7\">De modo geral, cada transação requer de 5 a 10 minutos antes de ser confirmada pela rede blockchain para as cadeias BTC e ETH; e cerca de 1 a 2 minutos para as cadeias TRON, TON, SOLANA.</p><p class=\"leading-7\">Se você encontrar algum problema durante o depósito ou a retirada, pode verificar sua transação usando o explorador de blockchain respectivo da rede ou entrar em contato com nosso suporte ao vivo.</p>"
+  },
+  "faqEight": {
+    "title": "De onde vêm as confirmações de transação?",
+    "content": "<p class=\"leading-7\">Todas as informações de confirmação vêm da blockchain e dos mineradores da blockchain</p>"
+  },
+  "faqNine": {
+    "title": "Os seus jogos são justos?",
+    "content": "<p class=\"leading-7\">Transparência, Confiança e Justiça são parte dos valores fundamentais de {{gameLink}} e a base do nosso negócio. Esta é a razão pela qual trabalhamos apenas com parceiros de jogos de confiança e de alto nível para oferecer aos nossos clientes a experiência de qualidade que eles merecem.</p><p class=\"leading-7\">Todos os jogos de nossos parceiros são rigorosamente testados quanto à aleatoriedade por auditores independentes e são licenciados por reguladores de jogos, que os submetem a auditorias frequentes em seu Gerador de Números Aleatórios.</p>"
+  },
+  "faqTen": {
+    "title": "O que devo fazer se meu jogo travar ou se eu me desconectar?",
+    "content": "<p class=\"leading-7\">Se você encontrar algum problema técnico, tente atualizar a página. Os estados dos jogos são salvos por nossos provedores e você deve ver seu estado anterior do jogo quando se reconectar.</p>"
+  }
+}

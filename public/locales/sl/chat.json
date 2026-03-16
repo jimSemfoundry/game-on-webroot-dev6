@@ -1,0 +1,13 @@
+{
+  "global": "Globalen",
+  "notifications": "Obvestila",
+  "support": "Podpora",
+  "retry": "Poskusi znova",
+  "customerServiceChatFailedToLoad": "Klepet s podporo strankam se ni naložil",
+  "read": "Prebrano",
+  "unread": "Neprebrano",
+  "customerService": "Podpora strankam",
+  "today": "danes",
+  "earlier": "prej",
+  "older": "starejše"
+}

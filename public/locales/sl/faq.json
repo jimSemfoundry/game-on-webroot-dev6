@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Koliko star sem mora biti, da se registriram na vaši strani?",
+    "content": "<p class=\"leading-7\">Moraš biti star vsaj {{faqAge}} let ali doseči starostno mejo v svoji jurisdikciji, da se registriraš. Prav tako moraš biti pravno upravičen, da igraš spletne igre v skladu z zakoni, ki veljajo zate. Za več informacij preberi naše pogoje storitve.</p><p class=\"leading-7\">Igranje iger je lahko zasvojljivo, zato se igralcem svetuje, da ravnajo odgovorno.</p>"
+  },
+  "faqTwo": {
+    "title": "Katero valuto podpira denarnica?",
+    "content": "<p class=\"leading-7\">Podpiramo glavne kriptovalute, kot so {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Kako lahko položim denar?",
+    "content": "<p class=\"leading-7\">Pojdi na svojo profilno stran in klikni na \"Položi\", izberi kriptovaluto po svoji izbiri, kopiraj naslov denarnice ali skeniraj QR kodo za plačilo.</p>"
+  },
+  "faqFour": {
+    "title": "Ali lahko zamenjam svoje kriptovalute na vaši strani?",
+    "content": "<p class=\"leading-7\">{{siteName}} ponuja funkcijo zamenjave, kjer lahko varno in enostavno zamenjaš svoje kriptovalute za druge kriptovalute. Vendar pa ima vsa kripto, ki je deponirana v {{siteName}}, zahtevo po 1x rolloverju, kar pomeni, da moraš staviti s svojimi deponiranimi sredstvi vsaj 1-krat, preden jih lahko zamenjaš.</p>"
+  },
+  "faqFive": {
+    "title": "Kako lahko dvignem denar?",
+    "content": "<p class=\"leading-7\">Pojdi na svojo profilno stran in klikni na \"Dvigni\", vnesi naslov denarnice, na katero želiš dvigniti, in znesek, ki ga želiš dvigniti. (Upoštevaj, da se lahko zaračunajo različne pristojbine glede na različne blockchain-e)</p>"
+  },
+  "faqSix": {
+    "title": "Kakšen je minimalni znesek dviga za vsako kriptovaluto?",
+    "content": "<p class=\"leading-7\">Zaradi razlike v vrednosti kriptovalut in različnih stroškov rudarjenja, preveri svojo stran za dvige za minimalne zneske dviga, ki se nanašajo na vsako kriptovaluto.</p>"
+  },
+  "faqSeven": {
+    "title": "Koliko časa traja, da položim in dvignem denar?",
+    "content": "<p class=\"leading-7\">Vsaka transakcija na blockchain-u zahteva več ciklov za potrditev.</p><p class=\"leading-7\">Na splošno vsaka transakcija zahteva 5-10 minut, preden jo lahko potrdi blockchain omrežje za BTC in ETH verigo; ter približno 1-2 minuti za TRON, TON, SOLANA verigo.</p><p class=\"leading-7\">Če naletiš na kakršne koli težave med pologom ali dvigom, lahko preveriš svojo transakcijo z uporabo ustreznega blockchain raziskovalca za omrežje ali kontaktiraš našo podporo v živo.</p>"
+  },
+  "faqEight": {
+    "title": "Od kod prihajajo potrditve transakcij?",
+    "content": "<p class=\"leading-7\">Vse informacije o potrditvah prihajajo iz blockchain-a in rudarjev za blockchain.</p>"
+  },
+  "faqNine": {
+    "title": "So vaše igre poštene?",
+    "content": "<p class=\"leading-7\">Transparentnost, zaupanje in poštenost so del osnovnih vrednot {{gameLink}} in temelj našega poslovanja. To je razlog, zakaj sodelujemo le s zaupanja vrednimi partnerji za igre, da našim strankam zagotovimo kakovostno izkušnjo, ki si jo zaslužijo.</p><p class=\"leading-7\">Vse igre naših partnerjev so strogo testirane na naključnost s strani neodvisnih revizorjev in so licencirane s strani regulatorjev iger na srečo, ki jih podvržejo pogostim revizijam njihovega generatorja naključnih števil.</p>"
+  },
+  "faqTen": {
+    "title": "Kaj naj storim, če se moja igra zatakne ali če se odklopim?",
+    "content": "<p class=\"leading-7\">Če naletiš na kakršne koli tehnične težave, poskusi osvežiti stran. Stanja iger shranjujejo naši ponudniki in ob ponovnem povezovanju bi moral videti svoje prejšnje stanje igre.</p>"
+  }
+}

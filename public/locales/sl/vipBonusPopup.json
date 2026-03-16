@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "ŽIVLJENJSKO",
+    "reward": "DOSEŽKI \n NAGRADE",
+    "achievements": "Dosežki",
+    "achievementDescription": "Nagrade za dosežke so nagrade, podeljene za dosego novih mejnikov in premagovanje izzivov. Praznujemo vaš napredek in uspeh ter odklepamo zabavne presenečenja, ko dosegate nove dosežke!",
+    "claimDistribution": "Porazdelitev zahtevkov",
+    "claimDistributionDescription": "Vaše nagrade se takoj pridobijo in so na voljo za izplačilo iz vašega depozitnega <0>bonusnega sklada</0>, ko uveljavite novo nagrado za dosežek.",
+    "expiration": "Potek",
+    "expirationDescription": "Brez – zahtevki so na voljo, dokler je stanje Bonus Pool dovolj veliko.",
+    "generalTerms": "Splošni pogoji",
+    "generalTermsDescription": "Nagrade se izračunajo in knjižijo v USDT, nato pa so zaradi udobja prikazane v vaši izbrani fiat valuti. Upoštevajte, da so menjalni tečaji približni.\n\nKazino si pridržuje pravico, da kadar koli spremeni ali prekliče upravičenost brez obveznosti pojasnila. Vsaka zloraba ali goljufiva dejavnost bo privedla do diskvalifikacije iz promocije."
+  },
+  "luckyNumberSeven": {
+    "title": "Srečna številka \n Sedem",
+    "luckyNumberSeven": "Srečna številka Sedem",
+    "luckyNumberSevenDescription": "Zadenite srečne {{numberOne}} in osvojite sladek bonus! Če se vaš ID stave konča na {{numberTwo}}, {{numberThree}} ali {{numberFour}} med igranjem upravičenih slotov, boste prejeli presenečenje - do {{money}}! Samo zavrtite, zadenejte te srečne številke in pustite, da se zabava (in bonusi) začne!",
+    "automaticDistribution": "Porazdelitev zahtevkov",
+    "automaticDistributionDescription": "Nagrade se dodajo vašemu bonusnemu koledarju po zahtevku.",
+    "winningConditions": "Pogoji za zmago",
+    "winningConditionsDescription": "Če se vaš ID stave konča na {{number}}, boste samodejno prejeli {{percentage}} vašega zneska stave v vaš bonusni koledar.",
+    "winningConditionsDescription2": "Če se vaš ID stave konča na {{number}}, boste samodejno prejeli {{percentage}} vašega zneska stave v vaš bonusni koledar.",
+    "winningConditionsDescription3": "Če se vaš ID stave konča na {{number}}, boste samodejno prejeli {{percentage}} vašega zneska stave v vaš bonusni koledar.",
+    "expiration": "Potek",
+    "expirationDescription": "Brez - Nagrade se samodejno pošljejo v koledar.",
+    "eligibility": "Upravičenost",
+    "eligibilityDescription": "Samo stave, opravljene na {{providerOne}} Soft, Pragmatic Play in {{providerTwo}} slotih, so upravičene za to promocijo.",
+    "generalTerms": "Splošni pogoji",
+    "generalTermsDescription": "Vsako srečno {{number}} kombinacijo lahko osvojite enkrat na dan.\n\n Znesek bonusa je omejen na {{money}} na upravičen ID stave.\n\n Nagrade se izračunajo in pripišejo v BUCK/USDT, nato pa se prikažejo v vaši želeni fiat valuti za udobje. Upoštevajte, da so pretvorbe valut približne.\n\n Kasino si pridržuje pravico, da kadarkoli spremeni ali prekliče to promocijo. Zloraba ali goljufiva dejavnost bo privedla do diskvalifikacije iz promocije."
+  },
+  "mysteryBox": {
+    "title": "MESEČNO",
+    "reward": "MISTERIJA \n ŠKATLA",
+    "mysteryBox": "Misterija Škatla",
+    "mysteryBoxDescription": "Več ko igrate, boljše so vaše možnosti za velike dobitke. Odprite svojo Misterijo Škatlo vsak 7. dan v mesecu, da razkrijete presenečenja bonuse, prilagojene vaši aktivnosti. Zavrtite, igrajte in zahtevajte, kar vas čaka znotraj!",
+    "claimDistribution": "Porazdelitev zahtevkov",
+    "claimDistributionDescription": "100% na vaš račun",
+    "goldMembersAndAbove": "Zlati člani in višje",
+    "yourBalance": "100% na vaš račun",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Najmanjši znesek zahtevka je {{money}}",
+    "expiration": "Potek",
+    "expirationDescription": "Vaša Misterija Škatla mora biti zahtevana v 3 dneh od podelitve. Nezahtevane nagrade bodo potekle po tem obdobju.",
+    "generalTerms": "Splošni pogoji",
+    "generalTermsDescription": "Nagrade se izračunajo in pripišejo na podlagi prvega pologa uporabnika ali v USDT, če polog ni opravljen, pod pogojem, da je potreben 1x rollover. Zneski so prikazani v vaši želeni fiat valuti; pretvorbe so približne.\n\n Kasino si pridržuje pravico, da kadarkoli spremeni ali prekliče upravičenost brez predhodnega obvestila. Vsaka zloraba ali goljufija bo privedla do diskvalifikacije."
+  },
+  "TheCannon": {
+    "title": "TOP",
+    "reward": "TOP",
+    "theCannon": "Top",
+    "theCannonDescription": "Pripravite se, da sprožite Top — naš največji mesečni nagradni dogodek! Na {{day}}. dan v mesecu imajo upravičeni igralci priložnost, da ustrelijo svoj top in se prebijejo do eksplozivnih nagrad.",
+    "claimDistribution": "Porazdelitev zahtevkov",
+    "claimDistributionDescription": "{{percentageOne}} na vaš račun \n {{percentageTwo}} na vaš koledar za {{days}} dni",
+    "goldMembersAndAbove": "Zlati člani in višje",
+    "yourBalance": "{{percentage}} na vaš račun",
+    "yourCalendar": "{{percentage}} na vaš koledar za {{days}} dni",
+    "minimumClaimAmount": "Najmanjši znesek zahtevka je {{money}}",
+    "expiration": "Potek",
+    "expirationDescription": "Vaš top mora biti ustreljen pred naslednjim polnjenjem. Nezahtevane nagrade bodo potekle ob začetku naslednjega cikla.",
+    "generalTerms": "Splošni pogoji",
+    "generalTermsDescription": "Nagrade se izračunajo in pripišejo v BUCK/USDT, nato pa se prikažejo v vaši želeni fiat valuti za udobje. Upoštevajte, da so pretvorbe valut približne.\n\n Kasino si pridržuje pravico, da kadarkoli spremeni ali prekliče upravičenost, brez obveznosti, da to utemelji. Vsaka zloraba ali goljufiva dejavnost bo privedla do diskvalifikacije iz promocije."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "goBack": "Vissza",
+  "tryAgain": "Próbálja Újra",
+  "retry": "Újrapróbálkozás",
+  "retryConnection": "Kapcsolat Újrapróbálása",
+  "emptyStateNoContent": {
+    "title": "Még nincs itt semmi!",
+    "description": "Úgy tűnik, hogy jelenleg nincs itt tartalom. Nézz vissza később, vagy próbálj ki valami mást."
+  },
+  "failedToLoadPage": {
+    "title": "Valami hiba történt",
+    "description": "Rendszerhiba lépett fel az oldal betöltésekor. Kérlek, töltsd újra az oldalt, vagy lépj kapcsolatba a támogatással, ha a probléma továbbra is fennáll."
+  },
+  "otherActiveSession": {
+    "title": "Munkamenet hiba!",
+    "description": "Jelenleg nem elérhető a hozzáférés erről az eszközről biztonsági okokból. Ez lehet egy másik bejelentkezés vagy egy rendszerhiba következménye. Kérlek, próbáld újra, vagy használj egy másik eszközt."
+  },
+  "noInternetConnection": {
+    "title": "Hoppá! Offline vagy",
+    "description": "Úgy tűnik, hogy nem vagy csatlakozva az internethez. Ellenőrizd a Wi-Fi-t vagy a mobil adatforgalmat, és próbáld újra, amint visszajöttél az online állapotba."
+  },
+  "pageNotFound": {
+    "title": "Hoppá! Ez az oldal hiányzik",
+    "description": "Úgy tűnik, hogy ez az oldal nem létezik, vagy áthelyezték. Próbáld meg ellenőrizni az URL-t, vagy térj vissza a főoldalra."
+  },
+  "tooManyRequest": {
+    "title": "Tarts ki! Kicsit elfoglaltak vagyunk",
+    "description": "Úgy tűnik, hogy a szervereink jelenleg sok mindent kezelnek. Adj egy kis időt, és próbáld újra."
+  },
+  "underMaintenance": {
+    "title": "Hamarosan visszatérünk!",
+    "description": "Frissítéseket végzünk, hogy minden zökkenőmentesen működjön. Nézz vissza hamarosan!"
+  },
+  "userRestriction": {
+    "title": "Hoppá! Nem férhetsz hozzá ehhez",
+    "description": "Úgy tűnik, hogy nincs engedélyed ennek a megtekintésére. Ellenőrizd a hozzáférésed, vagy kérj segítséget."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "ÖMÜR BOYU",
+    "reward": "BAŞARILAR \n ÖDÜLLER",
+    "achievements": "Başarılar",
+    "achievementDescription": "Başarı Ödülleri, yeni kilometre taşlarına ulaşmak ve zorlukları aşmak için verilen ödüllerdir. İlerlemenizi ve başarınızı kutlar, yol boyunca yeni başarılar elde ettikçe eğlenceli sürprizler açar!",
+    "claimDistribution": "Talep Dağıtımı",
+    "claimDistributionDescription": "Yeni bir başarı ödülü talep ettiğinizde, ödülleriniz anında hak edilir ve yatırdığınız <0>bonus havuzundan</0> talep edilebilir.",
+    "expiration": "Son Kullanım Tarihi",
+    "expirationDescription": "Yok - Bonus Havuzu bakiyeniz yeterli olduğu sürece talepler mevcuttur.",
+    "generalTerms": "Genel Şartlar",
+    "generalTermsDescription": "Ödüller USDT cinsinden hesaplanır ve yatırılır, ardından kolaylık için tercih ettiğiniz itibari para biriminde gösterilir. Para birimi dönüşümlerinin yaklaşık olduğunu lütfen unutmayın.\n\nKumarhane, herhangi bir gerekçe göstermeksizin uygunluğu istediği zaman değiştirme veya iptal etme hakkını saklı tutar. Her türlü kötüye kullanım veya hileli faaliyet promosyondan diskalifiye edilmenize yol açar."
+  },
+  "luckyNumberSeven": {
+    "title": "Şanslı Numara \n Yedi",
+    "luckyNumberSeven": "Şanslı Numara Yedi",
+    "luckyNumberSevenDescription": "Şanslı {{numberOne}}'leri vur ve tatlı bir bonus kazan! Eğer Bahis ID'niz, uygun slotları oynarken {{numberTwo}}, {{numberThree}} veya {{numberFour}} ile bitiyorsa, sürpriz bir bonus alacaksınız - {{money}} kadar! Sadece çevir, o şanslı rakamları vur ve iyi zamanların (ve bonusların) gelmesine izin ver!",
+    "automaticDistribution": "Talep Dağıtımı",
+    "automaticDistributionDescription": "Ödüller, talep edildikten sonra bonus takviminize eklenir.",
+    "winningConditions": "Kazanç Şartları",
+    "winningConditionsDescription": "Eğer Bahis ID'niz {{number}} ile bitiyorsa, bahis tutarınızın {{percentage}}'sini otomatik olarak Bonus takviminize alacaksınız.",
+    "winningConditionsDescription2": "Eğer Bahis ID'niz {{number}} ile bitiyorsa, bahis tutarınızın {{percentage}}'sini otomatik olarak Bonus takviminize alacaksınız.",
+    "winningConditionsDescription3": "Eğer Bahis ID'niz {{number}} ile bitiyorsa, bahis tutarınızın {{percentage}}'sini otomatik olarak Bonus takviminize alacaksınız.",
+    "expiration": "Son Kullanım Tarihi",
+    "expirationDescription": "Yok - Ödüller otomatik olarak takvime gönderilir.",
+    "eligibility": "Uygunluk",
+    "eligibilityDescription": "Bu promosyon için yalnızca {{providerOne}} Soft, Pragmatic Play ve {{providerTwo}} Slotları üzerinde yapılan bahisler geçerlidir.",
+    "generalTerms": "Genel Şartlar",
+    "generalTermsDescription": "Her şanslı {{number}} kombinasyonunu günde bir kez kazanabilirsiniz.\n\n Bonus tutarı, her uygun Bahis ID'si için {{money}} ile sınırlıdır.\n\n Ödüller BUCK/USDT cinsinden hesaplanır ve kredi edilir, ardından kolaylık için tercih ettiğiniz fiat para biriminde gösterilir. Lütfen döviz dönüşümlerinin yaklaşık olduğunu unutmayın.\n\n Kumarhane, bu promosyonu herhangi bir zamanda değiştirme veya sona erdirme hakkını saklı tutar. Kötüye kullanım veya dolandırıcılık faaliyeti, promosyondan diskalifiye edilmenize yol açacaktır."
+  },
+  "mysteryBox": {
+    "title": "AYLIK",
+    "reward": "MYSTERY \n KUTUSU",
+    "mysteryBox": "Gizemli Kutu",
+    "mysteryBoxDescription": "Ne kadar çok oynarsanız, büyük kazanma şansınız o kadar artar. Her ayın 7'sinde Gizemli Kutunuzu açarak etkinliğinize özel sürpriz bonusları keşfedin. Çevirin, oynayın ve içinde bekleyenleri talep edin!",
+    "claimDistribution": "Talep Dağıtımı",
+    "claimDistributionDescription": "Bakiyenize %100",
+    "goldMembersAndAbove": "Altın Üyeler ve üzeri",
+    "yourBalance": "%100 bakiyenize",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Minimum talep tutarı {{money}}'dir.",
+    "expiration": "Son Kullanım Tarihi",
+    "expirationDescription": "Gizemli Kutunuz, verildikten sonra 3 gün içinde talep edilmelidir. Talep edilmeyen ödüller bu süre sonunda süresiz geçerliliğini yitirir.",
+    "generalTerms": "Genel Şartlar",
+    "generalTermsDescription": "Ödüller, kullanıcının ilk yatırımı veya hiç yatırım yapılmadıysa USDT cinsinden hesaplanır, 1x çevrim şartına tabidir. Tutarlar, tercih ettiğiniz fiat para biriminde gösterilir; dönüşümler yaklaşık olarak hesaplanır.\n\n Kumarhane, uygunluğu herhangi bir zamanda bildirimde bulunmaksızın değiştirme veya iptal etme hakkını saklı tutar. Herhangi bir kötüye kullanım veya dolandırıcılık, diskalifiye ile sonuçlanacaktır."
+  },
+  "TheCannon": {
+    "title": "SİLAH",
+    "reward": "TOP",
+    "theCannon": "Top",
+    "theCannonDescription": "En büyük aylık ödül etkinliğimiz olan Top'u serbest bırakmaya hazır olun! Her ayın {{day}}'sında, uygun oyuncular toplarını ateşleyip patlayıcı ödüller kazanma şansına sahip olurlar.",
+    "claimDistribution": "Talep Dağıtımı",
+    "claimDistributionDescription": "{{percentageOne}} bakiyenize \n {{percentageTwo}} takviminize {{days}} gün boyunca",
+    "goldMembersAndAbove": "Altın Üyeler ve üzeri",
+    "yourBalance": "{{percentage}} bakiyenize",
+    "yourCalendar": "{{percentage}} takviminize {{days}} gün boyunca",
+    "minimumClaimAmount": "Minimum talep tutarı {{money}}'dir.",
+    "expiration": "Son Kullanım Tarihi",
+    "expirationDescription": "Topunuz, bir sonraki yeniden yüklemeden önce ateşlenmelidir. Talep edilmeyen ödüller bir sonraki döngünün başlangıcında süresiz geçerliliğini yitirir.",
+    "generalTerms": "Genel Şartlar",
+    "generalTermsDescription": "Ödüller BUCK/USDT cinsinden hesaplanır ve kredi edilir, ardından kolaylık için tercih ettiğiniz fiat para biriminde gösterilir. Lütfen döviz dönüşümlerinin yaklaşık olduğunu unutmayın.\n\n Kumarhane, uygunluğu herhangi bir zamanda değiştirme veya iptal etme hakkını saklı tutar, gerekçe gösterme yükümlülüğü olmaksızın. Herhangi bir kötüye kullanım veya dolandırıcılık faaliyeti, promosyondan diskalifiye edilmenize yol açacaktır."
+  }
+}

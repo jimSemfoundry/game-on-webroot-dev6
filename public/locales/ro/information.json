@@ -1,0 +1,38 @@
+{
+  "goBack": "Înapoi",
+  "tryAgain": "Încercați din nou",
+  "retry": "Reîncercați",
+  "retryConnection": "Reîncercați conexiunea",
+  "emptyStateNoContent": {
+    "title": "Încă nu este nimic aici!",
+    "description": "Se pare că nu există conținut aici în acest moment. Verifică mai târziu sau încearcă altceva."
+  },
+  "failedToLoadPage": {
+    "title": "Ceva a mers prost",
+    "description": "A apărut o eroare de sistem în timpul încărcării paginii. Te rugăm să reîncarci pagina sau să contactezi suportul dacă problema persistă."
+  },
+  "otherActiveSession": {
+    "title": "Eroare de sesiune!",
+    "description": "Accesul de pe acest dispozitiv este în prezent indisponibil din motive de securitate. Acest lucru poate fi din cauza unei alte autentificări sau a unei probleme de sistem. Te rugăm să încerci din nou sau să folosești un alt dispozitiv."
+  },
+  "noInternetConnection": {
+    "title": "Ups! Ești offline",
+    "description": "Se pare că nu ești conectat la internet. Verifică-ți Wi-Fi-ul sau datele mobile și încearcă din nou odată ce ești online."
+  },
+  "pageNotFound": {
+    "title": "Ups! Această pagină lipsește",
+    "description": "Se pare că această pagină nu există sau a fost mutată. Încearcă să verifici URL-ul sau să te întorci acasă."
+  },
+  "tooManyRequest": {
+    "title": "Așteaptă puțin! Suntem puțin ocupați",
+    "description": "Se pare că serverele noastre gestionează multe în acest moment. Așteaptă un moment și încearcă din nou."
+  },
+  "underMaintenance": {
+    "title": "Ne întoarcem imediat!",
+    "description": "Facem câteva actualizări pentru a menține lucrurile în funcțiune. Verifică din nou în curând!"
+  },
+  "userRestriction": {
+    "title": "Ups! Nu poți accesa asta",
+    "description": "Se pare că nu ai permisiunea de a vizualiza asta. Verifică-ți accesul sau cere ajutor."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "faqOne": {
+    "title": "Czym są bonusy za awans?",
+    "content": "<p class=\"leading-7\">Bonus za awans to nasz sposób na okazanie wdzięczności lojalnym graczom, którzy są z nami od początku. W miarę awansowania graczy na poziomy VIP, odblokowują oni wyższe nagrody za awans.</p>"
+  },
+  "faqTwo": {
+    "title": "Czym jest codzienny cashback?",
+    "content": "<p class=\"leading-7\">Codzienny cashback będzie przyznawany graczom, którzy ponieśli straty w porównaniu do swojej kwoty depozytu. Ten bonus jest przyznawany codziennie jako procent od kwoty straty gracza. Procent codziennego cashbacku wzrasta wraz z poziomami VIP, aż do maksymalnego poziomu 40% cashbacku, najwyższego cashbacku w sieci. Proszę pamiętać, że ten bonus jest przeznaczony tylko dla graczy, którzy są na pozycji netto straty.</p>"
+  },
+  "faqThree": {
+    "title": "Czym są podboje/questy?",
+    "content": "<p class=\"leading-7\">Podboje to codzienne questy losowo przydzielane graczom, aby mogli zdobywać dodatkowe nagrody podczas gry na naszej stronie. Nagrody za podboje muszą być odebrane w ciągu 24 godzin przed następnym cyklem i wygasną, jeśli nie zostaną odebrane. Nagrody za podboje są wypłacane w BUCK/USDT i mogą być wymieniane na wybraną kryptowalutę za pomocą naszej funkcji wymiany.</p>"
+  },
+  "faqFour": {
+    "title": "Czym są nagrody turniejowe?",
+    "content": "<p class=\"leading-7\">Nagrody turniejowe to nagrody przyznawane za wyjątkowe osiągnięcia w zawodach. Nagrody turniejowe będą się kumulować do momentu ich odebrania i nie mają daty ważności. Nagrody turniejowe są wypłacane w BUCK/USDT i mogą być wymieniane na wybraną kryptowalutę za pomocą naszej funkcji wymiany.</p>"
+  },
+  "faqFive": {
+    "title": "Czym jest Super Rakeback?",
+    "content": "<p class=\"leading-7\">Super Rakeback to nasz mechanizm odblokowywania bonusów depozytowych. Procent Twojego zakładu (do 3%) jest zwracany za każdym razem, gdy stawiasz zakład. Im wyższy poziom VIP, tym wyższy wskaźnik odblokowania. Odblokowane BUCK/USDT = Zakład x 2,5% x Wskaźnik odblokowania%</p><p class=\"leading-7\">Wskaźnik odblokowania:</p><p class=\"leading-7\">VIP 0-40: 20%</p><p class=\"leading-7\">VIP 41-60: 32%</p><p class=\"leading-7\">VIP 61-80: 40%</p><p class=\"leading-7\">VIP 81-100: 52%</p><p class=\"leading-7\">VIP 101-125: 60%</p>"
+  },
+  "faqSix": {
+    "title": "Czym jest Booster?",
+    "content": "<p class=\"leading-7\">Boostery podwajają Twój Rakeback przez jedną godzinę za każdym razem, gdy polecony gracz dokonuje depozytu.</p><p class=\"leading-7\">Wzmocniony wskaźnik odblokowania:</p><p class=\"leading-7\">Wskaźnik odblokowania:</p><p class=\"leading-7\">VIP 0-40: 40%</p><p class=\"leading-7\">VIP 41-60: 72%</p><p class=\"leading-7\">VIP 61-80: 80%</p><p class=\"leading-7\">VIP 81-100: 102%</p><p class=\"leading-7\">VIP 101-125: 120%</p>"
+  },
+  "faqSeven": {
+    "title": "Czym jest kalendarz bonusów?",
+    "content": "<p class=\"leading-7\">Większość bonusów jest wypłacana w 50% do Twojego Salda Rzeczywistego i 50% do Twojego Kalendarza Bonusów. Bonusy wypłacane do Twojego Kalendarza Bonusów można odebrać co 8 godzin i wygasają w ciągu 24 godzin, jeśli nie zostaną odebrane. Pamiętaj, aby odbierać bonusy w swoim Kalendarzu Bonusów przynajmniej raz dziennie, aby upewnić się, że wszystkie Twoje nagrody są zebrane!</p>"
+  },
+  "faqEight": {
+    "title": "Czym jest tygodniowy bonus?",
+    "content": "<p class=\"leading-7\">Tygodniowy bonus to ekskluzywna korzyść na naszej stronie, zaprojektowana dla graczy, którzy są VIP2 i wyżej. Bonus jest przyznawany co tydzień w poniedziałki i wygasa, gdy pojawi się następny tygodniowy bonus. Wysokość bonusu zależy od kwoty postawionej w ciągu ostatniego tygodnia, z minimalnym efektywnym wymogiem zakładu wynoszącym {{minWager}} w ciągu ostatniego tygodnia.</p>"
+  },
+  "faqNine": {
+    "title": "Czym są osiągnięcia?",
+    "content": "<p class=\"leading-7\">Osiągnięcia to nasz sposób na uznanie Twojej aktywności na naszej platformie. Gdy odbierzesz swój bonus za osiągnięcie, zostanie on wypłacony do Twojego Kalendarza Bonusów i można go odebrać co 8 godzin, a wygasa w ciągu 24 godzin, jeśli nie zostanie odebrany.</p>"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Kui vana ma pean olema, et registreeruda teie saidil?",
+    "content": "<p class=\"leading-7\">Te peate olema vähemalt {{faqAge}} aastat vana või oma jurisdiktsiooni täisealine, et registreeruda. Samuti peate olema seaduslikult lubatud mängida veebimänge vastavalt teile kehtivatele seadustele. Lisainformatsiooni saamiseks lugege meie teenuse tingimusi.</p><p class=\"leading-7\">Mängimine võib olla sõltuvust tekitav ja mängijatele soovitatakse harjutada enesekontrolli.</p>"
+  },
+  "faqTwo": {
+    "title": "Millist valuutat rahakott toetab?",
+    "content": "<p class=\"leading-7\">Toetame peamisi krüptovaluutasid nagu {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Kuidas ma saan sissemakse teha?",
+    "content": "<p class=\"leading-7\">Mine oma profiili lehele ja kliki \"Sissemakse\", vali soovitud krüptovaluuta, kopeeri rahakoti aadress või skaneeri QR-kood maksmiseks.</p>"
+  },
+  "faqFour": {
+    "title": "Kas ma saan oma krüptovaluutasid teie saidil vahetada?",
+    "content": "<p class=\"leading-7\">{{siteName}} pakub vahetusfunktsiooni, kus saate ohutult ja lihtsalt vahetada oma krüptovaluutasid teiste krüptovaluutade vastu. Kuid müntide segamise murede tõttu on kõik {{siteName}}-s deponeeritud krüptovaluutad 1x läbimängimise nõudega, mis tähendab, et peate oma deponeeritud rahaga vähemalt 1 kord panustama, enne kui saate seda vahetada.</p>"
+  },
+  "faqFive": {
+    "title": "Kuidas ma saan raha välja võtta?",
+    "content": "<p class=\"leading-7\">Mine oma profiili lehele ja kliki \"Väljamakse\", sisesta rahakoti aadress, kuhu soovid raha välja võtta, ja summa, mille soovid välja võtta. (Palun pange tähele, et erinevad plokiahelad võivad kehtestada erinevaid tasusid)</p>"
+  },
+  "faqSix": {
+    "title": "Mis on iga krüptovaluuta minimaalne väljamakse summa?",
+    "content": "<p class=\"leading-7\">Kuna krüptovaluutade erinev väärtus ja erinevad kaevandustasud, palun kontrollige oma väljamakse lehte, et leida iga krüptovaluuta minimaalne väljamakse summa.</p>"
+  },
+  "faqSeven": {
+    "title": "Kui kaua kulub sissemakse ja väljamakse tegemiseks?",
+    "content": "<p class=\"leading-7\">Iga tehing plokiahelas vajab kinnitamiseks mitmeid tsükleid.</p><p class=\"leading-7\">Üldiselt vajab iga tehing BTC ja ETH plokiahela jaoks 5-10 minutit enne, kui see plokiahela võrgu poolt kinnitatakse; ja umbes 1-2 minutit TRON, TON, SOLANA plokiahela jaoks.</p><p class=\"leading-7\">Kui teil tekib sissemakse või väljamakse tegemisel probleeme, saate kontrollida oma tehingut vastava plokiahela uurija kaudu või võtta ühendust meie reaalajas toega.</p>"
+  },
+  "faqEight": {
+    "title": "Kust tulevad tehingu kinnitused?",
+    "content": "<p class=\"leading-7\">Kõik kinnitusteave tuleb plokiahelast ja plokiahela kaevandajatelt</p>"
+  },
+  "faqNine": {
+    "title": "Kas teie mängud on õiged?",
+    "content": "<p class=\"leading-7\">Läbipaistvus, usaldus ja õiglus on osa {{gameLink}} põhiväärtustest ja meie äri alusest. Just sellepärast teeme koostööd ainult usaldusväärsete tippmängupartneritega, et pakkuda meie klientidele kvaliteetset kogemust, mida nad väärivad.</p><p class=\"leading-7\">Kõik meie partnerite mängud on sõltumatute audiitorite poolt rangelt testitud juhuslikkuse osas ja need on litsentseeritud mänguregulaatorite poolt, mis allutavad need sagedastele audititele nende juhuslike numbrite generaatori osas.</p>"
+  },
+  "faqTen": {
+    "title": "Mida ma peaksin tegema, kui mu mäng hangub või kui ma kaotan ühenduse?",
+    "content": "<p class=\"leading-7\">Kui teil tekib tehnilisi probleeme, proovige lehte värskendada. Mängu olekud salvestatakse meie pakkujate poolt ja peaksite nägema oma eelmist mänguolekut, kui te uuesti ühendate.</p>"
+  }
+}

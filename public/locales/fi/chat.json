@@ -1,0 +1,13 @@
+{
+  "global": "Globaali",
+  "notifications": "Ilmoitukset",
+  "support": "Tuki",
+  "retry": "Yritä uudelleen",
+  "customerServiceChatFailedToLoad": "Asiakaspalvelun chat ei latautunut",
+  "read": "Lue",
+  "unread": "Lukematon",
+  "customerService": "Asiakaspalvelu",
+  "today": "tänään",
+  "earlier": "aiemmin",
+  "older": "vanhemmat"
+}

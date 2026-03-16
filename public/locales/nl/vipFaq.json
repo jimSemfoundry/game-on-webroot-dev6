@@ -1,0 +1,38 @@
+{
+  "faqOne": {
+    "title": "Wat zijn Level-Up Bonussen?",
+    "content": "<p class=\"leading-7\">Level-up bonus is onze manier om waardering te tonen voor loyale spelers die vanaf het begin bij ons zijn. Naarmate spelers de VIP-niveaus omhoog gaan, ontgrendelen ze hogere level-up beloningen.</p>"
+  },
+  "faqTwo": {
+    "title": "Wat is Dagelijkse Cashback?",
+    "content": "<p class=\"leading-7\">Dagelijkse Cashback wordt toegekend aan spelers die verliezen hebben geleden ten opzichte van hun stortingsbedrag. Deze bonus wordt dagelijks uitgegeven als een percentage van het verliesbedrag van de speler. Het percentage dagelijkse cashback zal toenemen met je VIP-niveaus, tot een maximum van 40% cashback, de hoogste cashback overal. Houd er rekening mee dat deze bonus alleen voor spelers is die in een netto verliespositie verkeren.</p>"
+  },
+  "faqThree": {
+    "title": "Wat zijn Overwinningen/Quests?",
+    "content": "<p class=\"leading-7\">Overwinningen zijn dagelijkse quests die willekeurig aan spelers worden gegeven zodat ze extra beloningen kunnen verdienen tijdens het spelen op onze website. Overwinningsbeloningen moeten binnen 24 uur worden geclaimd voordat de volgende cyclus begint en vervallen als ze niet worden geclaimd. Overwinningsbeloningen worden uitbetaald in BUCK/USDT en kunnen worden omgezet naar de cryptocurrency van jouw keuze via onze swapfunctie.</p>"
+  },
+  "faqFour": {
+    "title": "Wat zijn Toernooibeloningen?",
+    "content": "<p class=\"leading-7\">Toernooibeloningen zijn prijzen die worden gegeven voor uitstekende prestaties in competities. Toernooibeloningen accumuleren totdat ze worden geclaimd en hebben geen vervaldatum. Toernooibeloningen worden uitbetaald in BUCK/USDT en kunnen worden omgezet naar de cryptocurrency van jouw keuze via onze swapfunctie.</p>"
+  },
+  "faqFive": {
+    "title": "Wat is Super Rakeback?",
+    "content": "<p class=\"leading-7\">Super Rakeback is onze mechanismen voor het ontgrendelen van jouw stortingsbonussen. Een percentage van jouw inzet (tot 3%) wordt elke keer dat je een weddenschap plaatst aan jou teruggegeven. Hoe hoger jouw VIP-niveau, hoe hoger het ontgrendelpercentage. Ontgrendelde BUCK/USDT = Inzet x 2.5% x Ontgrendelpercentage%</p><p class=\"leading-7\">Ontgrendelpercentage:</p><p class=\"leading-7\">VIP 0-40: 20%</p><p class=\"leading-7\">VIP 41-60: 32%</p><p class=\"leading-7\">VIP 61-80: 40%</p><p class=\"leading-7\">VIP 81-100: 52%</p><p class=\"leading-7\">VIP 101-125: 60%</p>"
+  },
+  "faqSix": {
+    "title": "Wat is een Booster?",
+    "content": "<p class=\"leading-7\">Boosters verdubbelen jouw Rakeback voor één uur elke keer dat een verwijzing een storting doet.</p><p class=\"leading-7\">Verhoogd Ontgrendelpercentage:</p><p class=\"leading-7\">Ontgrendelpercentage:</p><p class=\"leading-7\">VIP 0-40: 40%</p><p class=\"leading-7\">VIP 41-60: 72%</p><p class=\"leading-7\">VIP 61-80: 80%</p><p class=\"leading-7\">VIP 81-100: 102%</p><p class=\"leading-7\">VIP 101-125: 120%</p>"
+  },
+  "faqSeven": {
+    "title": "Wat is de Bonuskalender?",
+    "content": "<p class=\"leading-7\">De meeste bonussen worden 50% aan jouw Werkelijke Balans en 50% aan jouw Bonuskalender uitbetaald. Bonussen die aan jouw Bonuskalender worden uitbetaald, kunnen elke 8 uur worden geclaimd en vervallen binnen 24 uur als ze niet worden geclaimd. Vergeet niet om de bonussen in jouw Bonuskalender minstens één keer per dag te claimen om ervoor te zorgen dat al jouw beloningen worden verzameld!</p>"
+  },
+  "faqEight": {
+    "title": "Wat is de Wekelijkse Bonus?",
+    "content": "<p class=\"leading-7\">De Wekelijkse Bonus is een exclusieve perk op onze website ontworpen voor spelers die VIP2 en hoger zijn. De bonus wordt wekelijks op maandag uitgegeven en vervalt wanneer de volgende wekelijkse bonus uitkomt. De grootte van de bonus hangt af van het bedrag dat in de afgelopen week is ingezet, met een effectieve minimum inzetvereiste van {{minWager}} in de afgelopen week.</p>"
+  },
+  "faqNine": {
+    "title": "Wat zijn Prestaties?",
+    "content": "<p class=\"leading-7\">Prestaties zijn onze manier om jouw activiteit op ons platform te erkennen. Wanneer je jouw prestatiebonus claimt, wordt deze uitbetaald aan jouw Bonuskalender en kan deze elke 8 uur worden geclaimd en vervalt binnen 24 uur als deze niet wordt geclaimd.</p>"
+  }
+}

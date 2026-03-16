@@ -1,0 +1,13 @@
+{
+  "global": "Global",
+  "notifications": "Notificaciones",
+  "support": "Soporte",
+  "retry": "Reintentar",
+  "customerServiceChatFailedToLoad": "El chat de atención al cliente no se pudo cargar",
+  "read": "Leer",
+  "unread": "No leído",
+  "customerService": "Servicio al cliente",
+  "today": "hoy",
+  "earlier": "antes",
+  "older": "más antiguo"
+}

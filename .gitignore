@@ -1,0 +1,27 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+dev-dist
+*.local
+count.txt
+.env
+.nitro
+.tanstack
+.idea/
+
+# YoYo AI version control directory
+.yoyo/
+AGENTS.md
+branch-assets/
+
+# AI generated documentation files (根目录)
+/*.md
+!README.md
+
+# version.json
+public/version.json
+stats.html
+
+# TanStack Router generated files
+src/routeTree.gen.ts

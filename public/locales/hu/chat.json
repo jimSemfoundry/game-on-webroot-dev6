@@ -1,0 +1,13 @@
+{
+  "global": "Globális",
+  "notifications": "Értesítések",
+  "support": "Támogatás",
+  "retry": "Próbálja újra",
+  "customerServiceChatFailedToLoad": "Az ügyfélszolgálati csevegés nem töltődött be",
+  "read": "Olvasott",
+  "unread": "Olvasatlan",
+  "customerService": "Ügyfélszolgálat",
+  "today": "ma",
+  "earlier": "korábban",
+  "older": "régebbi"
+}

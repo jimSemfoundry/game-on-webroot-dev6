@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "평생",
+    "reward": "업적 \n 보상",
+    "achievements": "업적",
+    "achievementDescription": "업적 보상은 새로운 이정표에 도달하고 도전을 정복하기 위해 주어지는 보상입니다. 이는 여러분의 진행과 성공을 축하하며, 새로운 업적을 달성할 때마다 재미있는 놀라움을 열어줍니다!",
+    "claimDistribution": "보상 분배",
+    "claimDistributionDescription": "새로운 업적 보상을 받을 때마다 보상이 즉시 확정되며, 입금 <0>보너스 풀</0>에서 바로 청구할 수 있습니다.",
+    "expiration": "만료",
+    "expirationDescription": "없음 - 보너스 풀 잔액이 충분한 동안 언제든지 청구 가능합니다.",
+    "generalTerms": "일반 약관",
+    "generalTermsDescription": "보상은 USDT로 계산 및 지급되며, 편의를 위해 선호하는 법정화폐로 표시됩니다. 환율 변환은 근사치입니다.\n\n카지노는 사유를 밝히지 않고 언제든지 자격을 변경 또는 철회할 권리를 보유합니다. 부정 행위나 악용이 발견될 경우 프로모션 대상에서 제외됩니다."
+  },
+  "luckyNumberSeven": {
+    "title": "행운의 숫자 \n 일곱",
+    "luckyNumberSeven": "행운의 숫자 일곱",
+    "luckyNumberSevenDescription": "행운의 {{numberOne}}을 맞추고 달콤한 보너스를 얻으세요! 귀하의 베팅 ID가 적격 슬롯을 플레이하는 동안 {{numberTwo}}, {{numberThree}} 또는 {{numberFour}}로 끝나면 놀라운 보너스를 받을 수 있습니다 - 최대 {{money}}까지! 그냥 돌리고, 그 행운의 숫자를 맞추고, 좋은 시간(및 보너스)을 즐기세요!",
+    "automaticDistribution": "보상 분배",
+    "automaticDistributionDescription": "보상은 청구 시 귀하의 보너스 캘린더에 추가됩니다.",
+    "winningConditions": "당첨 조건",
+    "winningConditionsDescription": "귀하의 베팅 ID가 {{number}}로 끝나면, 귀하의 베팅 금액의 {{percentage}}가 자동으로 귀하의 보너스 캘린더에 적립됩니다.",
+    "winningConditionsDescription2": "귀하의 베팅 ID가 {{number}}로 끝나면, 귀하의 베팅 금액의 {{percentage}}가 자동으로 귀하의 보너스 캘린더에 적립됩니다.",
+    "winningConditionsDescription3": "귀하의 베팅 ID가 {{number}}로 끝나면, 귀하의 베팅 금액의 {{percentage}}가 자동으로 귀하의 보너스 캘린더에 적립됩니다.",
+    "expiration": "만료",
+    "expirationDescription": "없음 - 보상은 자동으로 캘린더로 전송됩니다.",
+    "eligibility": "자격",
+    "eligibilityDescription": "오직 {{providerOne}} Soft, Pragmatic Play 및 {{providerTwo}} 슬롯에서의 베팅만이 이 프로모션에 해당됩니다.",
+    "generalTerms": "일반 약관",
+    "generalTermsDescription": "매일 한 번씩 행운의 {{number}} 조합을 이길 수 있습니다. \n\n 보너스 금액은 적격 베팅 ID당 {{money}}로 제한됩니다. \n\n 보상은 BUCK/USDT로 계산되고 적립된 후, 편의를 위해 귀하가 선호하는 법정 통화로 표시됩니다. 환율 변환은 대략적입니다. \n\n 카지노는 언제든지 이 프로모션을 수정하거나 종료할 권리를 보유합니다. 남용 또는 사기 행위는 프로모션에서 실격 처리됩니다."
+  },
+  "mysteryBox": {
+    "title": "월간",
+    "reward": "신비한 \n 상자",
+    "mysteryBox": "신비한 상자",
+    "mysteryBoxDescription": "더 많이 플레이할수록 큰 보상을 받을 확률이 높아집니다. 매달 7일에 신비한 상자를 열어 귀하의 활동에 맞춘 놀라운 보너스를 확인하세요. 돌리고, 플레이하고, 안에 기다리고 있는 것을 청구하세요!",
+    "claimDistribution": "보상 분배",
+    "claimDistributionDescription": "귀하의 잔액에 100%",
+    "goldMembersAndAbove": "골드 회원 이상",
+    "yourBalance": "귀하의 잔액에 100%",
+    "yourCalendar": "",
+    "minimumClaimAmount": "최소 청구 금액은 {{money}}입니다.",
+    "expiration": "만료",
+    "expirationDescription": "신비한 상자는 수여된 후 3일 이내에 청구해야 합니다. 청구되지 않은 보상은 이 기간 후에 만료됩니다.",
+    "generalTerms": "일반 약관",
+    "generalTermsDescription": "보상은 사용자의 첫 입금 또는 입금이 없을 경우 USDT를 기준으로 계산되며, 1배 롤오버가 필요합니다. 금액은 귀하가 선호하는 법정 통화로 표시되며, 환율 변환은 대략적입니다.\n\n카지노는 사전 통지 없이 언제든지 자격을 수정하거나 취소할 권리를 보유합니다. 모든 남용 또는 사기는 실격 처리됩니다."
+  },
+  "TheCannon": {
+    "title": "대포",
+    "reward": "대포",
+    "theCannon": "대포",
+    "theCannonDescription": "대포를 발사할 준비를 하세요 — 우리의 가장 큰 월간 보상 이벤트입니다! 매달 {{day}}일에 적격 플레이어는 대포를 발사하고 폭발적인 상대로 나아갈 기회를 얻습니다.",
+    "claimDistribution": "보상 분배",
+    "claimDistributionDescription": "{{percentageOne}} 귀하의 잔액에 \n {{percentageTwo}} 귀하의 캘린더에 {{days}}일 동안",
+    "goldMembersAndAbove": "골드 회원 이상",
+    "yourBalance": "{{percentage}} 귀하의 잔액에",
+    "yourCalendar": "{{percentage}} 귀하의 캘린더에 {{days}}일 동안",
+    "minimumClaimAmount": "최소 청구 금액은 {{money}}입니다.",
+    "expiration": "만료",
+    "expirationDescription": "귀하의 대포는 다음 재장전 전에 발사해야 합니다. 청구되지 않은 보상은 다음 사이클 시작 시 만료됩니다.",
+    "generalTerms": "일반 약관",
+    "generalTermsDescription": "보상은 BUCK/USDT로 계산되고 적립된 후, 편의를 위해 귀하가 선호하는 법정 통화로 표시됩니다. 환율 변환은 대략적입니다.\n\n카지노는 언제든지 자격을 수정하거나 취소할 권리를 보유하며, 정당한 이유 없이 이를 수행할 수 있습니다. 모든 남용 또는 사기 행위는 프로모션에서 실격 처리됩니다."
+  }
+}

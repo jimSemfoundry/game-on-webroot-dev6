@@ -1,0 +1,42 @@
+{
+  "faqOne": {
+    "title": "Ilang taon ang kailangan kong maging upang magrehistro sa iyong site?",
+    "content": "<p class=\"leading-7\">Kailangan mong maging hindi bababa sa {{faqAge}} taong gulang o nasa edad ng mayorya sa iyong hurisdiksyon upang magrehistro. Kailangan mo ring legal na pinahihintulutan na maglaro ng mga online na laro ayon sa mga batas na naaangkop sa iyo. Para sa karagdagang impormasyon, mangyaring basahin ang aming mga tuntunin ng serbisyo.</p><p class=\"leading-7\">Ang paglalaro ay maaaring maging nakaka-adik, at pinapayuhan ang mga manlalaro na magpakatino.</p>"
+  },
+  "faqTwo": {
+    "title": "Anong pera ang sinusuportahan ng wallet?",
+    "content": "<p class=\"leading-7\">Sinusuportahan namin ang mga pangunahing cryptocurrency tulad ng {{currency}}</p>"
+  },
+  "faqThree": {
+    "title": "Paano ako magdedeposito?",
+    "content": "<p class=\"leading-7\">Pumunta sa iyong profile page at i-click ang \"Deposit\", piliin ang cryptocurrency na nais mo, kopyahin ang wallet address o i-scan ang QR code para sa pagbabayad.</p>"
+  },
+  "faqFour": {
+    "title": "Maaari ko bang ipagpalit ang aking mga cryptocurrency sa iyong site?",
+    "content": "<p class=\"leading-7\">Nag-aalok ang {{siteName}} ng isang swap feature kung saan maaari mong ligtas at madaling ipagpalit ang iyong mga cryptocurrency sa iba pang cryptocurrency. Gayunpaman, dahil sa mga alalahanin sa coin mixing, ang lahat ng crypto na idineposito sa {{siteName}} ay may 1x rollover requirement, na nangangahulugang kailangan mong magpusta gamit ang iyong idinepositong pondo ng hindi bababa sa 1 beses bago mo ito maipagpalit.</p>"
+  },
+  "faqFive": {
+    "title": "Paano ako magwi-withdraw?",
+    "content": "<p class=\"leading-7\">Pumunta sa iyong profile page at i-click ang \"Withdraw\", ilagay ang address ng wallet na nais mong pag-withdrawan at ang halaga na nais mong i-withdraw. (Mangyaring tandaan na maaaring may iba't ibang bayarin na ipinapataw ayon sa iba't ibang blockchain)</p>"
+  },
+  "faqSix": {
+    "title": "Ano ang minimum na halaga ng pag-withdraw para sa bawat cryptocurrency?",
+    "content": "<p class=\"leading-7\">Dahil sa iba't ibang halaga ng cryptocurrency pati na rin ang iba't ibang bayarin sa pagmimina, mangyaring tingnan ang iyong withdrawal page para sa minimum na halaga ng pag-withdraw na nauugnay sa bawat cryptocurrency.</p>"
+  },
+  "faqSeven": {
+    "title": "Gaano katagal ang pagdedeposito at pag-withdraw?",
+    "content": "<p class=\"leading-7\">Bawat transaksyon sa blockchain ay nangangailangan ng ilang cycle upang makumpirma.</p><p class=\"leading-7\">Sa pangkalahatan, bawat transaksyon ay nangangailangan ng 5-10 minuto bago ito makumpirma ng blockchain network para sa BTC at ETH chain; at mga 1-2 minuto para sa TRON, TON, SOLANA chain.</p><p class=\"leading-7\">Kung makatagpo ka ng anumang problema sa panahon ng pagdedeposito o pag-withdraw, maaari mong suriin ang iyong transaksyon gamit ang kani-kanilang blockchain explorer para sa network o makipag-ugnayan sa aming live support.</p>"
+  },
+  "faqEight": {
+    "title": "Saan nagmumula ang mga kumpirmasyon ng transaksyon?",
+    "content": "<p class=\"leading-7\">Lahat ng impormasyon ng kumpirmasyon ay nagmumula sa blockchain at mga minero para sa blockchain</p>"
+  },
+  "faqNine": {
+    "title": "Makatotohanan ba ang iyong mga laro?",
+    "content": "<p class=\"leading-7\">Ang Transparency, Trust, at Fairness ay bahagi ng mga pangunahing halaga ng {{gameLink}} at ang pundasyon ng aming negosyo. Ito ang dahilan kung bakit nakikipagtulungan lamang kami sa mga pinagkakatiwalaang nangungunang kasosyo sa laro upang bigyan ang aming mga customer ng kalidad na karanasan na nararapat sa kanila.</p><p class=\"leading-7\">Lahat ng mga laro mula sa aming mga kasosyo ay masusing sinuri para sa randomness ng mga independiyenteng auditor, at lisensyado ng mga regulator ng gaming na sumasailalim sa madalas na pagsusuri sa kanilang Random Number Generator.</p>"
+  },
+  "faqTen": {
+    "title": "Ano ang dapat kong gawin kung ang aking laro ay nag-hang o kung ako ay na-disconnect?",
+    "content": "<p class=\"leading-7\">Kung makatagpo ka ng anumang teknikal na problema, mangyaring subukang i-refresh ang pahina. Ang mga estado ng laro ay nai-save ng aming mga provider at dapat mong makita ang iyong nakaraang estado ng laro kapag nag-reconnect ka.</p>"
+  }
+}

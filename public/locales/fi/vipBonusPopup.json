@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "ELÄMÄN AIKAINEN",
+    "reward": "SAAVUTUKSET \n PALKINNOT",
+    "achievements": "Saavutukset",
+    "achievementDescription": "Saavutuspalkinnot ovat palkintoja, jotka annetaan uusien virstanpylväiden saavuttamisesta ja haasteiden voittamisesta. Ne juhlistavat edistymistäsi ja menestystäsi, avaten hauskoja yllätyksiä, kun saavutat uusia saavutuksia matkan varrella!",
+    "claimDistribution": "Vaatimusten jakaminen",
+    "claimDistributionDescription": "Palkintosi vahvistetaan välittömästi ja ne ovat lunastettavissa talletus-<0>bonuspools</0>ta aina, kun lunastat uuden saavutuspalkinnon.",
+    "expiration": "Voimassaolo",
+    "expirationDescription": "Ei vanhenemista – lunastukset ovat saatavilla niin kauan kuin Bonus Pool -saldo on riittävä.",
+    "generalTerms": "Yleiset ehdot",
+    "generalTermsDescription": "Palkinnot lasketaan ja hyvitetään USDT:nä ja näytetään sen jälkeen sinulle mieluisassa fiat-valuutassa. Huomioithan, että valuuttamuunnokset ovat suuntaa-antavia.\n\nKasino pidättää oikeuden muuttaa tai perua kelpoisuuden milloin tahansa ilman perusteluvelvollisuutta. Kaikki väärinkäyttö tai vilpillinen toiminta johtaa kampanjasta sulkemiseen."
+  },
+  "luckyNumberSeven": {
+    "title": "Onnekas Numero \n Seitsemän",
+    "luckyNumberSeven": "Onnekas Numero Seitsemän",
+    "luckyNumberSevenDescription": "Osu onnekkaisiin {{numberOne}}:iin ja ansaitse makea bonus! Jos Vedon ID päättyy {{numberTwo}}, {{numberThree}} tai {{numberFour}} pelatessasi kelvollisia kolikkopelejä, saat yllätysbonsuksen - jopa {{money}}! Pyöräytä, osu noihin onnekkaisiin numeroihin ja anna hyvien aikojen (ja bonusten) alkaa!",
+    "automaticDistribution": "Vaatimusten jakaminen",
+    "automaticDistributionDescription": "Palkinnot lisätään bonuskalenteriisi vaatimisen jälkeen.",
+    "winningConditions": "Voittamisen ehdot",
+    "winningConditionsDescription": "Jos Vedon ID päättyy {{number}}, saat {{percentage}} vedon määrästäsi automaattisesti Bonus-kalenteriisi.",
+    "winningConditionsDescription2": "Jos Vedon ID päättyy {{number}}, saat {{percentage}} vedon määrästäsi automaattisesti Bonus-kalenteriisi.",
+    "winningConditionsDescription3": "Jos Vedon ID päättyy {{number}}, saat {{percentage}} vedon määrästäsi automaattisesti Bonus-kalenteriisi.",
+    "expiration": "Voimassaolo",
+    "expirationDescription": "Ei - Palkinnot lähetetään automaattisesti kalenteriin.",
+    "eligibility": "Kelpoisuus",
+    "eligibilityDescription": "Vain vedot, jotka on asetettu {{providerOne}} Soft, Pragmatic Play ja {{providerTwo}} kolikkopeleihin, kelpaavat tähän kampanjaan.",
+    "generalTerms": "Yleiset ehdot",
+    "generalTermsDescription": "Voit voittaa jokaisen onnekkaan {{number}} yhdistelmän kerran päivässä.\n\n Bonusmäärä on rajoitettu {{money}}:iin per kelvollinen Vedon ID.\n\n Palkinnot lasketaan ja hyvitetään BUCK/USDT-määräisenä, ja ne näytetään sitten valitsemassasi fiat-valuutassa mukavuuden vuoksi. Huomaa, että valuuttamuunnokset ovat suuntaa-antavia.\n\n Kasinolla on oikeus muuttaa tai lopettaa tämä kampanja milloin tahansa. Väärinkäyttö tai petollinen toiminta johtaa hylkäämiseen kampanjasta."
+  },
+  "mysteryBox": {
+    "title": "KUUKAUSITTAIN",
+    "reward": "MYSTEERI \n LAATIKKO",
+    "mysteryBox": "Mysteerilaatikko",
+    "mysteryBoxDescription": "Mitä enemmän pelaat, sitä paremmat mahdollisuudet sinulla on voittaa suuria. Avaa Mysteerilaatikkosi joka kuukauden 7. päivä paljastaaksesi yllätysbonsuksia, jotka on räätälöity toimintaasi. Pyöräytä, pelaa ja vaadi, mitä sisällä odottaa!",
+    "claimDistribution": "Vaatimusten jakaminen",
+    "claimDistributionDescription": "100% saldoosi",
+    "goldMembersAndAbove": "Kultajäsenet ja sitä korkeammat",
+    "yourBalance": "100% saldoosi",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Vähimmäisvaatimussumma on {{money}}",
+    "expiration": "Voimassaolo",
+    "expirationDescription": "Mysteerilaatikkosi on vaadittava 3 päivän kuluessa sen myöntämisestä. Vaatimattomat palkinnot vanhenevat tämän ajan jälkeen.",
+    "generalTerms": "Yleiset ehdot",
+    "generalTermsDescription": "Palkinnot lasketaan ja hyvitetään käyttäjän ensimmäisen talletuksen perusteella tai USDT:ssä, jos talletusta ei ole tehty, edellyttäen 1x kierrätysvaatimus. Määrät näytetään valitsemassasi fiat-valuutassa; muunnokset ovat suuntaa-antavia.\n\nKasinolla on oikeus muuttaa tai peruuttaa kelpoisuus milloin tahansa ilman ennakkoilmoitusta. Mahdollinen väärinkäyttö tai petos johtaa hylkäämiseen."
+  },
+  "TheCannon": {
+    "title": "KANONI",
+    "reward": "KANONI",
+    "theCannon": "Kanuuna",
+    "theCannonDescription": "Valmistaudu vapauttamaan Kanuuna - suurin kuukausittainen palkintotapahtumamme! Jokaisen kuukauden {{day}}. päivänä kelpoiset pelaajat saavat mahdollisuuden ampua kanuunsa ja räjäyttää tiensä räjähtäviin palkintoihin.",
+    "claimDistribution": "Vaatimusten jakaminen",
+    "claimDistributionDescription": "{{percentageOne}} saldoosi \n {{percentageTwo}} kalenteriisi {{days}} päivän ajaksi",
+    "goldMembersAndAbove": "Kultajäsenet ja sitä korkeammat",
+    "yourBalance": "{{percentage}} saldoosi",
+    "yourCalendar": "{{percentage}} kalenteriisi {{days}} päivän ajaksi",
+    "minimumClaimAmount": "Vähimmäisvaatimussumma on {{money}}",
+    "expiration": "Voimassaolo",
+    "expirationDescription": "Kanuunasi on ammuttava ennen seuraavaa latausta. Vaatimattomat palkinnot vanhenevat seuraavan sykli alussa.",
+    "generalTerms": "Yleiset ehdot",
+    "generalTermsDescription": "Palkinnot lasketaan ja hyvitetään BUCK/USDT-määräisenä, ja ne näytetään sitten valitsemassasi fiat-valuutassa mukavuuden vuoksi. Huomaa, että valuuttamuunnokset ovat suuntaa-antavia.\n\nKasinolla on oikeus muuttaa tai peruuttaa kelpoisuus milloin tahansa ilman velvollisuutta perustella. Mahdollinen väärinkäyttö tai petollinen toiminta johtaa hylkäämiseen kampanjasta."
+  }
+}

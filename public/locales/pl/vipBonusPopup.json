@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "CAŁOKSZTAŁT",
+    "reward": "OSIĄGNIĘCIA \n NAGRODY",
+    "achievements": "Osiągnięcia",
+    "achievementDescription": "Nagrody za osiągnięcia to nagrody przyznawane za osiąganie nowych kamieni milowych i pokonywanie wyzwań. Świętują Twój postęp i sukces, odblokowując zabawne niespodzianki, gdy osiągasz nowe wyczyny po drodze!",
+    "claimDistribution": "Dystrybucja nagród",
+    "claimDistributionDescription": "Twoje nagrody są natychmiast przyznawane i dostępne do odebrania z Twojej <0>puli bonusowej</0> z depozytu za każdym razem, gdy odbierasz nową nagrodę za osiągnięcie.",
+    "expiration": "Wygaszenie",
+    "expirationDescription": "Brak – odbiór jest możliwy, o ile saldo puli bonusowej jest wystarczające.",
+    "generalTerms": "Ogólne warunki",
+    "generalTermsDescription": "Nagrody są obliczane i księgowane w USDT, a następnie wyświetlane w preferowanej walucie fiducjarnej dla wygody. Pamiętaj, że przeliczenia walut są przybliżone.\n\nKasyno zastrzega sobie prawo do zmiany lub cofnięcia uprawnień w dowolnym momencie bez obowiązku uzasadnienia. Jakiekolwiek nadużycia lub działania oszukańcze skutkują wykluczeniem z promocji."
+  },
+  "luckyNumberSeven": {
+    "title": "Szczęśliwa Liczba \n Siedem",
+    "luckyNumberSeven": "Szczęśliwa Liczba Siedem",
+    "luckyNumberSevenDescription": "Złap Szczęśliwe {{numberOne}} i zdobądź słodki bonus! Jeśli Twój identyfikator zakładu kończy się na {{numberTwo}}, {{numberThree}} lub {{numberFour}} podczas gry w kwalifikujące się automaty, otrzymasz niespodziankę - do {{money}}! Po prostu kręć, trafiaj te szczęśliwe cyfry i pozwól, aby dobre czasy (i bonusy) się toczyły!",
+    "automaticDistribution": "Dystrybucja nagród",
+    "automaticDistributionDescription": "Nagrody są dodawane do Twojego kalendarza bonusów po ich odebraniu.",
+    "winningConditions": "Warunki wygranej",
+    "winningConditionsDescription": "Jeśli Twój identyfikator zakładu kończy się na {{number}}, otrzymasz {{percentage}} wartości swojego zakładu automatycznie do swojego kalendarza bonusów.",
+    "winningConditionsDescription2": "Jeśli Twój identyfikator zakładu kończy się na {{number}}, otrzymasz {{percentage}} wartości swojego zakładu automatycznie do swojego kalendarza bonusów.",
+    "winningConditionsDescription3": "Jeśli Twój identyfikator zakładu kończy się na {{number}}, otrzymasz {{percentage}} wartości swojego zakładu automatycznie do swojego kalendarza bonusów.",
+    "expiration": "Wygaszenie",
+    "expirationDescription": "Brak - Nagrody są automatycznie wysyłane do kalendarza.",
+    "eligibility": "Kwalifikowalność",
+    "eligibilityDescription": "Tylko zakłady postawione na {{providerOne}} Soft, Pragmatic Play i {{providerTwo}} Slots kwalifikują się do tej promocji.",
+    "generalTerms": "Ogólne warunki",
+    "generalTermsDescription": "Możesz wygrać każdą szczęśliwą kombinację {{number}} raz dziennie.\n\nKwota bonusu jest ograniczona do {{money}} na kwalifikujący się identyfikator zakładu.\n\nNagrody są obliczane i przyznawane w BUCK/USDT, a następnie wyświetlane w preferowanej walucie fiat dla wygody. Należy pamiętać, że przeliczenia walutowe są przybliżone.\n\nKasyno zastrzega sobie prawo do modyfikacji lub zakończenia tej promocji w dowolnym momencie. Nadużycia lub oszustwa skutkują dyskwalifikacją z promocji."
+  },
+  "mysteryBox": {
+    "title": "MIESIĘCZNY",
+    "reward": "MYSTERY \n BOX",
+    "mysteryBox": "Mystery Box",
+    "mysteryBoxDescription": "Im więcej grasz, tym lepsze masz szanse na wielką wygraną. Otwórz swoje Mystery Box 7. dnia każdego miesiąca, aby odkryć niespodzianki bonusowe dostosowane do Twojej aktywności. Kręć, graj i odbierz to, co czeka w środku!",
+    "claimDistribution": "Dystrybucja nagród",
+    "claimDistributionDescription": "100% do Twojego salda",
+    "goldMembersAndAbove": "Złoci członkowie i wyżej",
+    "yourBalance": "100% do Twojego salda",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Minimalna kwota do odebrania to {{money}}",
+    "expiration": "Wygaszenie",
+    "expirationDescription": "Twój Mystery Box musi być odebrany w ciągu 7 dni od przyznania. Niezgłoszone nagrody wygasną po tym okresie.",
+    "generalTerms": "Ogólne warunki",
+    "generalTermsDescription": "Nagrody są obliczane i przyznawane na podstawie pierwszej wpłaty użytkownika lub w USDT, jeśli nie dokonano wpłaty, z wymogiem 1x obrotu. Kwoty są wyświetlane w preferowanej walucie fiat; przeliczenia są przybliżone.\n\nKasyno zastrzega sobie prawo do modyfikacji lub unieważnienia kwalifikacji w dowolnym momencie bez powiadomienia. Jakiekolwiek nadużycia lub oszustwa skutkują dyskwalifikacją."
+  },
+  "TheCannon": {
+    "title": "KANAŁ",
+    "reward": "DZIAŁO",
+    "theCannon": "Działo",
+    "theCannonDescription": "Przygotuj się na uwolnienie Działa — naszego największego miesięcznego wydarzenia nagród! W {{day}}-tym dniu każdego miesiąca, kwalifikujący się gracze mają szansę wystrzelić swoje działo i zdobyć eksplodujące nagrody.",
+    "claimDistribution": "Dystrybucja nagród",
+    "claimDistributionDescription": "{{percentageOne}} do Twojego salda \n {{percentageTwo}} do Twojego kalendarza na {{days}} dni",
+    "goldMembersAndAbove": "Złoci członkowie i wyżej",
+    "yourBalance": "{{percentage}} do Twojego salda",
+    "yourCalendar": "{{percentage}} do Twojego kalendarza na {{days}} dni",
+    "minimumClaimAmount": "Minimalna kwota do odebrania to {{money}}",
+    "expiration": "Wygaszenie",
+    "expirationDescription": "Twoje działo musi być wystrzelone przed następnym załadunkiem. Niezgłoszone nagrody wygasną na początku następnego cyklu.",
+    "generalTerms": "Ogólne warunki",
+    "generalTermsDescription": "Nagrody są obliczane i przyznawane w BUCK/USDT, a następnie wyświetlane w preferowanej walucie fiat dla wygody. Należy pamiętać, że przeliczenia walutowe są przybliżone.\n\nKasyno zastrzega sobie prawo do modyfikacji lub unieważnienia kwalifikacji w dowolnym momencie, bez obowiązku uzasadnienia. Jakiekolwiek nadużycia lub oszustwa prowadzą do dyskwalifikacji z promocji."
+  }
+}

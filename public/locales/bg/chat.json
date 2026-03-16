@@ -1,0 +1,13 @@
+{
+  "global": "Глобален",
+  "notifications": "Известия",
+  "support": "Поддръжка",
+  "retry": "Опитай отново",
+  "customerServiceChatFailedToLoad": "Чатът за обслужване на клиенти не успя да се зареди",
+  "read": "Прочетено",
+  "unread": "Непрочетено",
+  "customerService": "Обслужване на клиенти",
+  "today": "днес",
+  "earlier": "по-рано",
+  "older": "по-стари"
+}

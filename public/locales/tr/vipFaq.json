@@ -1,0 +1,38 @@
+{
+  "faqOne": {
+    "title": "Seviye Atlama Bonusları Nedir?",
+    "content": "<p class=\"leading-7\">Seviye atlama bonusu, başlangıçtan beri bizimle olan sadık oyunculara olan takdirimizi gösterme şeklimizdir. Oyuncular VIP seviyelerinde yükseldikçe, daha yüksek seviye atlama ödüllerinin kilidini açarlar.</p>"
+  },
+  "faqTwo": {
+    "title": "Günlük Nakit İadesi Nedir?",
+    "content": "<p class=\"leading-7\">Günlük nakit iadesi, yatırdıkları miktara karşı kayıp yaşayan oyunculara verilecektir. Bu bonus, oyuncunun kayıp miktarının yüzdesi olarak günlük olarak verilmektedir. Günlük nakit iade yüzdesi, VIP seviyenizle birlikte artacak ve maksimum %40 nakit iadesine kadar yükselebilir, bu da en yüksek nakit iadesidir. Lütfen bu bonusun yalnızca net kayıp durumundaki oyuncular için geçerli olduğunu unutmayın.</p>"
+  },
+  "faqThree": {
+    "title": "Fetihler/Görevler Nedir?",
+    "content": "<p class=\"leading-7\">Fetihler, oyunculara web sitemizde oynarken ekstra ödüller kazanmaları için rastgele verilen günlük görevlerdir. Fetih Ödülleri, bir sonraki döngüden önce 24 saat içinde talep edilmelidir ve talep edilmezse süresi dolacaktır. Fetih ödülleri BUCK/USDT cinsinden ödenir ve değişim işlevimiz aracılığıyla tercih ettiğiniz kripto para birimine dönüştürülebilir.</p>"
+  },
+  "faqFour": {
+    "title": "Turnuva Ödülleri Nedir?",
+    "content": "<p class=\"leading-7\">Turnuva Ödülleri, yarışmalardaki olağanüstü performans için verilen ödüllerdir. Turnuva Ödülleri, talep edilene kadar birikir ve son kullanma tarihi yoktur. Turnuva ödülleri BUCK/USDT cinsinden ödenir ve değişim işlevimiz aracılığıyla tercih ettiğiniz kripto para birimine dönüştürülebilir.</p>"
+  },
+  "faqFive": {
+    "title": "Süper Rakeback Nedir?",
+    "content": "<p class=\"leading-7\">Süper Rakeback, yatırım bonuslarınızı açmanın mekanizmasıdır. Her bahis koyduğunuzda, bahsinizin %3'e kadar bir yüzdesi size geri döner. VIP seviyeniz ne kadar yüksekse, açılma oranı o kadar yüksek olur. Açılan BUCK/USDT= Bahis x %2.5 x Açılma oranı%</p><p class=\"leading-7\">Açılma Oranı:</p><p class=\"leading-7\">VIP 0-40: %20</p><p class=\"leading-7\">VIP 41-60: %32</p><p class=\"leading-7\">VIP 61-80: %40</p><p class=\"leading-7\">VIP 81-100: %52</p><p class=\"leading-7\">VIP 101-125: %60</p>"
+  },
+  "faqSix": {
+    "title": "Booster Nedir?",
+    "content": "<p class=\"leading-7\">Booster'lar, bir referans her para yatırdığında Rakeback'inizi bir saat boyunca iki katına çıkarır.</p><p class=\"leading-7\">Artırılmış Açılma Oranı:</p><p class=\"leading-7\">Açılma Oranı:</p><p class=\"leading-7\">VIP 0-40: %40</p><p class=\"leading-7\">VIP 41-60: %72</p><p class=\"leading-7\">VIP 61-80: %80</p><p class=\"leading-7\">VIP 81-100: %102</p><p class=\"leading-7\">VIP 101-125: %120</p>"
+  },
+  "faqSeven": {
+    "title": "Bonus Takvimi Nedir?",
+    "content": "<p class=\"leading-7\">Çoğu bonus, Gerçek Bakiyenize %50 ve Bonus Takviminize %50 olarak ödenir. Bonus Takviminize ödenen bonuslar her 8 saatte bir talep edilebilir ve talep edilmezse 24 saat içinde süresi dolacaktır. Tüm ödüllerinizin toplandığından emin olmak için Bonus Takviminizdeki bonusları günde en az bir kez talep etmeyi unutmayın!</p>"
+  },
+  "faqEight": {
+    "title": "Haftalık Bonus Nedir?",
+    "content": "<p class=\"leading-7\">Haftalık Bonus, VIP2 ve üzeri oyuncular için tasarlanmış özel bir avantajdır. Bonus haftalık olarak Pazartesi günleri verilir ve bir sonraki haftalık bonus çıktığında süresi dolar. Bonusun büyüklüğü, son hafta içinde yapılan bahis miktarına bağlıdır ve son hafta içinde en az {{minWager}} etkili bahis yapma gerekliliği vardır.</p>"
+  },
+  "faqNine": {
+    "title": "Başarılar Nedir?",
+    "content": "<p class=\"leading-7\">Başarılar, platformumuzdaki etkinliğinizi tanımanın bir yoludur. Başarı bonusunuzu talep ettiğinizde, Bonus Takviminize ödenecek ve her 8 saatte bir talep edilebilir ve talep edilmezse 24 saat içinde süresi dolacaktır.</p>"
+  }
+}

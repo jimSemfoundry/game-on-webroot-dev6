@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "VIE",
+    "reward": "RÉCOMPENSES \n D'ACCOMPLISSEMENTS",
+    "achievements": "Accomplissements",
+    "achievementDescription": "Les récompenses d'accomplissement sont des récompenses données pour atteindre de nouveaux jalons et conquérir des défis. Elles célèbrent votre progression et votre succès, débloquant des surprises amusantes au fur et à mesure que vous réalisez de nouveaux exploits !",
+    "claimDistribution": "Distribution des Réclamations",
+    "claimDistributionDescription": "Vos récompenses sont acquises instantanément et disponibles à réclamer depuis votre <0>pool bonus</0> de dépôt chaque fois que vous réclamez une nouvelle récompense de réussite.",
+    "expiration": "Expiration",
+    "expirationDescription": "Aucune - Les réclamations sont possibles tant que le solde de votre Pool Bonus est suffisant.",
+    "generalTerms": "Conditions Générales",
+    "generalTermsDescription": "Les récompenses sont calculées et créditées en USDT, puis affichées dans votre devise fiduciaire préférée pour plus de commodité. Veuillez noter que les conversions de devises sont approximatives.\n\nLe casino se réserve le droit de modifier ou de révoquer l’éligibilité à tout moment, sans obligation de justification. Tout abus ou activité frauduleuse entraînera la disqualification de la promotion."
+  },
+  "luckyNumberSeven": {
+    "title": "Numéro Chanceux \n Sept",
+    "luckyNumberSeven": "Numéro Chanceux Sept",
+    "luckyNumberSevenDescription": "Atteignez les Lucky {{numberOne}} et obtenez un bonus sucré ! Si votre ID de pari se termine par {{numberTwo}}, {{numberThree}} ou {{numberFour}} en jouant à des machines à sous éligibles, vous recevrez un bonus surprise - jusqu'à {{money}} ! Il suffit de tourner, d'atteindre ces chiffres chanceux et de laisser les bons moments (et les bonus) rouler !",
+    "automaticDistribution": "Distribution des Réclamations",
+    "automaticDistributionDescription": "Les récompenses sont ajoutées à votre calendrier de bonus après réclamation.",
+    "winningConditions": "Conditions de Gain",
+    "winningConditionsDescription": "Si votre ID de pari se termine par {{number}}, vous recevrez {{percentage}} de votre montant de pari automatiquement dans votre calendrier de Bonus.",
+    "winningConditionsDescription2": "Si votre ID de pari se termine par {{number}}, vous recevrez {{percentage}} de votre montant de pari automatiquement dans votre calendrier de Bonus.",
+    "winningConditionsDescription3": "Si votre ID de pari se termine par {{number}}, vous recevrez {{percentage}} de votre montant de pari automatiquement dans votre calendrier de Bonus.",
+    "expiration": "Expiration",
+    "expirationDescription": "Aucune - Les récompenses sont automatiquement envoyées au calendrier.",
+    "eligibility": "Éligibilité",
+    "eligibilityDescription": "Seuls les paris placés sur {{providerOne}} Soft, Pragmatic Play et {{providerTwo}} Slots sont éligibles pour cette promotion.",
+    "generalTerms": "Conditions Générales",
+    "generalTermsDescription": "Vous pouvez gagner chaque combo chanceux {{number}} une fois par jour.\n\n Le montant du bonus est plafonné à {{money}} par ID de pari éligible.\n\n Les récompenses sont calculées et créditées en BUCK/USDT, puis affichées dans votre devise fiat préférée pour plus de commodité. Veuillez noter que les conversions de devises sont approximatives.\n\n Le casino se réserve le droit de modifier ou de mettre fin à cette promotion à tout moment. L'abus ou l'activité frauduleuse entraînera une disqualification de la promotion."
+  },
+  "mysteryBox": {
+    "title": "MENSUEL",
+    "reward": "BOÎTE \n MYSTÉRIEUSE",
+    "mysteryBox": "Boîte Mystérieuse",
+    "mysteryBoxDescription": "Plus vous jouez, meilleures sont vos chances de gagner gros. Ouvrez votre Boîte Mystérieuse chaque 7 du mois pour révéler des bonus surprises adaptés à votre activité. Tournez, jouez et réclamez ce qui vous attend à l'intérieur !",
+    "claimDistribution": "Distribution des Réclamations",
+    "claimDistributionDescription": "100% à votre solde",
+    "goldMembersAndAbove": "Membres Or et plus",
+    "yourBalance": "100% à votre solde",
+    "yourCalendar": "",
+    "minimumClaimAmount": "Le montant minimum de réclamation est {{money}}",
+    "expiration": "Expiration",
+    "expirationDescription": "Votre Boîte Mystérieuse doit être réclamée dans les 3 jours suivant son attribution. Les récompenses non réclamées expireront après cette période.",
+    "generalTerms": "Conditions Générales",
+    "generalTermsDescription": "Les récompenses sont calculées et créditées en fonction du premier dépôt de l'utilisateur ou en USDT si aucun dépôt n'est effectué, sous réserve d'un rollover de 1x requis. Les montants sont affichés dans votre devise fiat préférée ; les conversions sont approximatives.\n\nLe casino se réserve le droit de modifier ou de révoquer l'éligibilité à tout moment sans préavis. Tout abus ou fraude entraînera une disqualification."
+  },
+  "TheCannon": {
+    "title": "LE",
+    "reward": "CANON",
+    "theCannon": "Le Canon",
+    "theCannonDescription": "Préparez-vous à libérer Le Canon — notre plus grand événement de récompense mensuel ! Le {{day}} de chaque mois, les joueurs éligibles ont la chance de tirer leur canon et de faire exploser leurs prix.",
+    "claimDistribution": "Distribution des Réclamations",
+    "claimDistributionDescription": "{{percentageOne}} à votre solde \n {{percentageTwo}} à votre calendrier pendant {{days}} jours",
+    "goldMembersAndAbove": "Membres Or et plus",
+    "yourBalance": "{{percentage}} à votre solde",
+    "yourCalendar": "{{percentage}} à votre calendrier pendant {{days}} jours",
+    "minimumClaimAmount": "Le montant minimum de réclamation est {{money}}",
+    "expiration": "Expiration",
+    "expirationDescription": "Votre canon doit être tiré avant le prochain rechargement. Les récompenses non réclamées expireront au début du prochain cycle.",
+    "generalTerms": "Conditions Générales",
+    "generalTermsDescription": "Les récompenses sont calculées et créditées en BUCK/USDT, puis affichées dans votre devise fiat préférée pour plus de commodité. Veuillez noter que les conversions de devises sont approximatives.\n\nLe casino se réserve le droit de modifier ou de révoquer l'éligibilité à tout moment, sans obligation de justification. Tout abus ou activité frauduleuse entraînera une disqualification de la promotion."
+  }
+}

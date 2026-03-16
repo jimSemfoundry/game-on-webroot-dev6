@@ -1,0 +1,63 @@
+{
+  "achievements": {
+    "title": "終身",
+    "reward": "成就 \n 獎勵",
+    "achievements": "成就",
+    "achievementDescription": "成就獎勵是為達到新里程碑和克服挑戰而頒發的獎勵。它們慶祝您的進步和成功，隨著您在過程中達成新成就，解鎖有趣的驚喜！",
+    "claimDistribution": "索取分配",
+    "claimDistributionDescription": "當您領取新的成就獎勵時，您的獎勵會立即歸屬並可從您的存款<0>獎金池</0>中領取。",
+    "expiration": "到期",
+    "expirationDescription": "無 - 只要您的獎金池餘額充足即可領取。",
+    "generalTerms": "一般條款",
+    "generalTermsDescription": "獎勵以 USDT 計算並發放，之後為方便起見以您偏好的法幣顯示。請注意，匯率換算為近似值。\n\n賭場保留隨時修改或取消資格的權利，且無須說明理由。任何濫用或欺詐行為都將導致取消活動資格。"
+  },
+  "luckyNumberSeven": {
+    "title": "幸運數字 \n 七",
+    "luckyNumberSeven": "幸運數字七",
+    "luckyNumberSevenDescription": "擊中幸運 {{numberOne}}，獲得甜蜜獎金！如果您的投注 ID 以 {{numberTwo}}、{{numberThree}} 或 {{numberFour}} 結尾，並在符合條件的老虎機上遊玩，您將獲得驚喜獎金 - 高達 {{money}}！只需旋轉，擊中那些幸運數字，讓美好時光（和獎金）開始吧！",
+    "automaticDistribution": "索取分配",
+    "automaticDistributionDescription": "獎勵在索取後會添加到您的獎金日曆中。",
+    "winningConditions": "獲勝條件",
+    "winningConditionsDescription": "如果您的投注 ID 以 {{number}} 結尾，您將自動獲得 {{percentage}} 的投注金額到您的獎金日曆中。",
+    "winningConditionsDescription2": "如果您的投注 ID 以 {{number}} 結尾，您將自動獲得 {{percentage}} 的投注金額到您的獎金日曆中。",
+    "winningConditionsDescription3": "如果您的投注 ID 以 {{number}} 結尾，您將自動獲得 {{percentage}} 的投注金額到您的獎金日曆中。",
+    "expiration": "到期",
+    "expirationDescription": "無 - 獎勵會自動發送到日曆。",
+    "eligibility": "資格",
+    "eligibilityDescription": "僅在 {{providerOne}} Soft、Pragmatic Play 和 {{providerTwo}} 老虎機上進行的投注符合此促銷的資格。",
+    "generalTerms": "一般條款",
+    "generalTermsDescription": "您每天可以贏得每個幸運 {{number}} 組合一次。\n\n 獎金金額以每個符合條件的投注 ID 限制在 {{money}}。\n\n 獎勵以 BUCK/USDT 計算並入賬，然後以您首選的法定貨幣顯示以方便使用。請注意，貨幣轉換為近似值。\n\n賭場保留隨時修改或終止此促銷的權利。濫用或欺詐行為將導致失去參加促銷的資格。"
+  },
+  "mysteryBox": {
+    "title": "每月",
+    "reward": "神秘 \n 盒子",
+    "mysteryBox": "神秘盒子",
+    "mysteryBoxDescription": "您玩得越多，獲得大獎的機會就越大。每月的第 7 天打開您的神秘盒子，揭示根據您的活動量身定制的驚喜獎金。旋轉、遊玩，並索取裡面等待的獎勵！",
+    "claimDistribution": "索取分配",
+    "claimDistributionDescription": "100% 到您的餘額",
+    "goldMembersAndAbove": "金會員及以上",
+    "yourBalance": "100% 到您的餘額",
+    "yourCalendar": "",
+    "minimumClaimAmount": "最低索取金額為 {{money}}",
+    "expiration": "到期",
+    "expirationDescription": "您的神秘盒子必須在獲得後 3 天內索取。未索取的獎勵在此期間後將過期。",
+    "generalTerms": "一般條款",
+    "generalTermsDescription": "獎勵根據用戶的首次存款計算並入賬，若未進行存款則以 USDT 計算，需滿足 1 倍的投注要求。金額以您首選的法定貨幣顯示；轉換為近似值。\n\n賭場保留隨時修改或撤銷資格的權利，恕不另行通知。任何濫用或欺詐行為將導致失去參加的資格。"
+  },
+  "TheCannon": {
+    "title": "火炮",
+    "reward": "火炮",
+    "theCannon": "火炮",
+    "theCannonDescription": "準備好釋放火炮 - 我們最大的每月獎勵活動！在每月的 {{day}} 日，符合條件的玩家有機會發射他們的火炮，並衝向爆炸性的獎品。",
+    "claimDistribution": "索取分配",
+    "claimDistributionDescription": "{{percentageOne}} 到您的餘額 \n {{percentageTwo}} 到您的日曆，持續 {{days}} 天",
+    "goldMembersAndAbove": "金會員及以上",
+    "yourBalance": "{{percentage}} 到您的餘額",
+    "yourCalendar": "{{percentage}} 到您的日曆，持續 {{days}} 天",
+    "minimumClaimAmount": "最低索取金額為 {{money}}",
+    "expiration": "到期",
+    "expirationDescription": "您的火炮必須在下次重新加載之前發射。未索取的獎勵將在下一個周期開始時過期。",
+    "generalTerms": "一般條款",
+    "generalTermsDescription": "獎勵以 BUCK/USDT 計算並入賬，然後以您首選的法定貨幣顯示以方便使用。請注意，貨幣轉換為近似值。\n\n賭場保留隨時修改或撤銷資格的權利，無需說明。任何濫用或欺詐行為將導致失去參加促銷的資格。"
+  }
+}
